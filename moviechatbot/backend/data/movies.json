@@ -1,0 +1,3810 @@
+[
+  {
+    "title": "Iron Man",
+    "type": "Movie",
+    "genres": ["Action", "Sci-Fi"],
+    "year": 2008,
+    "rating": 7.9,
+    "similar": ["Iron Man 2", "Iron Man 3", "The Avengers", "Thor"]
+  },
+  {
+    "title": "The Conjuring",
+    "type": "Movie",
+    "genres": ["Horror", "Thriller"],
+    "year": 2013,
+    "rating": 7.5,
+    "similar": ["Annabelle", "Insidious", "Sinister"]
+  },
+  {
+    "title": "Breaking Bad",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2008,
+    "rating": 9.5,
+    "similar": ["Better Call Saul", "Narcos", "Ozark"]
+  },
+  {
+    "title": "Stranger Things",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Horror"],
+    "year": 2016,
+    "rating": 8.7,
+    "similar": ["Dark", "Locke & Key", "The OA"]
+  },
+  {
+    "title": "Avengers: Endgame",
+    "type": "Movie",
+    "genres": ["Action", "Sci-Fi"],
+    "year": 2019,
+    "rating": 8.4,
+    "similar": ["Avengers: Infinity War", "Iron Man", "Thor: Ragnarok"]
+  },
+  {
+    "title": "Narcos",
+    "type": "Series",
+    "genres": ["Crime", "Drama"],
+    "year": 2015,
+    "rating": 8.8,
+    "similar": ["El Chapo", "Breaking Bad", "Snowfall"]
+  },
+  {
+    "title": "The Dark Knight",
+    "type": "Movie",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 2008,
+    "rating": 9.0,
+    "similar": ["Batman Begins", "The Dark Knight Rises", "Joker"]
+  },
+  {
+    "title": "Friends",
+    "type": "Series",
+    "genres": ["Comedy", "Romance"],
+    "year": 1994,
+    "rating": 8.9,
+    "similar": ["How I Met Your Mother", "The Big Bang Theory", "New Girl"]
+  },
+  {
+    "title": "The Matrix",
+    "type": "Movie",
+    "genres": ["Action", "Sci-Fi"],
+    "year": 1999,
+    "rating": 8.7,
+    "similar": ["The Matrix Reloaded", "Inception", "Blade Runner 2049"]
+  },
+  {
+    "title": "Game of Thrones",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy"],
+    "year": 2011,
+    "rating": 9.2,
+    "similar": ["House of the Dragon", "The Witcher", "Vikings"]
+  },
+  {
+    "title": "The Witcher",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2019,
+    "rating": 8.2,
+    "similar": ["Game of Thrones", "Shadow and Bone", "The Mandalorian"]
+  },
+  {
+    "title": "The Shawshank Redemption",
+    "type": "Movie",
+    "genres": ["Drama"],
+    "year": 1994,
+    "rating": 9.3,
+    "similar": ["The Green Mile", "Forrest Gump", "The Godfather"]
+  },
+  {
+    "title": "The Godfather",
+    "type": "Movie",
+    "genres": ["Crime", "Drama"],
+    "year": 1972,
+    "rating": 9.2,
+    "similar": ["The Godfather Part II", "Goodfellas", "Casino"]
+  },
+  {
+    "title": "The Dark Knight",
+    "type": "Movie",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 2008,
+    "rating": 9.0,
+    "similar": ["Batman Begins", "The Dark Knight Rises", "Zodiac"]
+  },
+  {
+    "title": "Pulp Fiction",
+    "type": "Movie",
+    "genres": ["Crime", "Drama"],
+    "year": 1994,
+    "rating": 8.9,
+    "similar": ["Reservoir Dogs", "Kill Bill", "Inglourious Basterds"]
+  },
+  {
+    "title": "Fight Club",
+    "type": "Movie",
+    "genres": ["Drama"],
+    "year": 1999,
+    "rating": 8.8,
+    "similar": ["Se7en", "The Game", "Gone Girl"]
+  },
+  {
+    "title": "Inception",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2010,
+    "rating": 8.8,
+    "similar": ["Interstellar", "The Matrix", "Tenet"]
+  },
+  {
+    "title": "Goodfellas",
+    "type": "Movie",
+    "genres": ["Biography", "Crime", "Drama"],
+    "year": 1990,
+    "rating": 8.7,
+    "similar": ["Casino", "The Irishman", "The Departed"]
+  },
+  {
+    "title": "The Matrix",
+    "type": "Movie",
+    "genres": ["Action", "Sci-Fi"],
+    "year": 1999,
+    "rating": 8.7,
+    "similar": ["The Matrix Reloaded", "Inception", "Blade Runner 2049"]
+  },
+  {
+    "title": "Seven",
+    "type": "Movie",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 1995,
+    "rating": 8.6,
+    "similar": ["Zodiac", "The Silence of the Lambs", "Prisoners"]
+  },
+  {
+    "title": "Interstellar",
+    "type": "Movie",
+    "genres": ["Adventure", "Drama", "Sci-Fi"],
+    "year": 2014,
+    "rating": 8.6,
+    "similar": ["Inception", "The Martian", "Gravity"]
+  },
+  {
+    "title": "Parasite",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama", "Thriller"],
+    "year": 2019,
+    "rating": 8.6,
+    "similar": ["Memories of Murder", "Snowpiercer", "Shoplifters"]
+  },
+  {
+    "title": "The Silence of the Lambs",
+    "type": "Movie",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 1991,
+    "rating": 8.6,
+    "similar": ["Hannibal", "Red Dragon", "Zodiac"]
+  },
+  {
+    "title": "Saving Private Ryan",
+    "type": "Movie",
+    "genres": ["Drama", "War"],
+    "year": 1998,
+    "rating": 8.6,
+    "similar": ["Hacksaw Ridge", "Dunkirk", "Band of Brothers"]
+  },
+  {
+    "title": "The Green Mile",
+    "type": "Movie",
+    "genres": ["Crime", "Drama", "Fantasy"],
+    "year": 1999,
+    "rating": 8.6,
+    "similar": ["The Shawshank Redemption", "Forrest Gump", "The Legend of Bagger Vance"]
+  },
+  {
+    "title": "Léon: The Professional",
+    "type": "Movie",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 1994,
+    "rating": 8.5,
+    "similar": ["La Femme Nikita", "Taken", "John Wick"]
+  },
+  {
+    "title": "The Departed",
+    "type": "Movie",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2006,
+    "rating": 8.5,
+    "similar": ["Infernal Affairs", "The Town", "Gone Baby Gone"]
+  },
+  {
+    "title": "The Prestige",
+    "type": "Movie",
+    "genres": ["Drama", "Mystery", "Thriller"],
+    "year": 2006,
+    "rating": 8.5,
+    "similar": ["The Illusionist", "Now You See Me", "Inception"]
+  },
+  {
+    "title": "Gladiator",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2000,
+    "rating": 8.5,
+    "similar": ["Braveheart", "Troy", "300"]
+  },
+  {
+    "title": "The Lion King",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Drama"],
+    "year": 1994,
+    "rating": 8.5,
+    "similar": ["Aladdin", "Beauty and the Beast", "The Jungle Book"]
+  },
+  {
+    "title": "American History X",
+    "type": "Movie",
+    "genres": ["Crime", "Drama"],
+    "year": 1998,
+    "rating": 8.5,
+    "similar": ["American Beauty", "Fight Club", "This Is England"]
+  },
+  {
+    "title": "The Usual Suspects",
+    "type": "Movie",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 1995,
+    "rating": 8.5,
+    "similar": ["Se7en", "The Departed", "L.A. Confidential"]
+  },
+  {
+    "title": "The Pianist",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Music"],
+    "year": 2002,
+    "rating": 8.5,
+    "similar": ["Schindler's List", "Life Is Beautiful", "The Book Thief"]
+  },
+  {
+    "title": "Terminator 2: Judgment Day",
+    "type": "Movie",
+    "genres": ["Action", "Sci-Fi"],
+    "year": 1991,
+    "rating": 8.6,
+    "similar": ["The Terminator", "Aliens", "RoboCop"]
+  },
+  {
+    "title": "Back to the Future",
+    "type": "Movie",
+    "genres": ["Adventure", "Comedy", "Sci-Fi"],
+    "year": 1985,
+    "rating": 8.5,
+    "similar": ["Ghostbusters", "Indiana Jones", "E.T."]
+  },
+  {
+    "title": "Whiplash",
+    "type": "Movie",
+    "genres": ["Drama", "Music"],
+    "year": 2014,
+    "rating": 8.5,
+    "similar": ["Black Swan", "Sound of Metal", "La La Land"]
+  },
+  {
+    "title": "Alien",
+    "type": "Movie",
+    "genres": ["Horror", "Sci-Fi"],
+    "year": 1979,
+    "rating": 8.5,
+    "similar": ["Aliens", "The Thing", "Prometheus"]
+  },
+  {
+    "title": "Django Unchained",
+    "type": "Movie",
+    "genres": ["Drama", "Western"],
+    "year": 2012,
+    "rating": 8.5,
+    "similar": ["Inglourious Basterds", "The Hateful Eight", "3:10 to Yuma"]
+  },
+  {
+    "title": "Avengers: Infinity War",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2018,
+    "rating": 8.4,
+    "similar": ["Avengers: Endgame", "Guardians of the Galaxy", "Captain America: Civil War"]
+  },
+  {
+    "title": "WALL·E",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Family"],
+    "year": 2008,
+    "rating": 8.4,
+    "similar": ["Up", "Finding Nemo", "Ratatouille"]
+  },
+  {
+    "title": "Joker",
+    "type": "Movie",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2019,
+    "rating": 8.4,
+    "similar": ["Taxi Driver", "Fight Club", "The King of Comedy"]
+  },
+  {
+    "title": "Spirited Away",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Family"],
+    "year": 2001,
+    "rating": 8.6,
+    "similar": ["Princess Mononoke", "My Neighbor Totoro", "Howl's Moving Castle"]
+  },
+  {
+    "title": "The Wolf of Wall Street",
+    "type": "Movie",
+    "genres": ["Biography", "Crime", "Drama"],
+    "year": 2013,
+    "rating": 8.2,
+    "similar": ["The Big Short", "Boiler Room", "American Psycho"]
+  },
+  {
+    "title": "La La Land",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama", "Music"],
+    "year": 2016,
+    "rating": 8.0,
+    "similar": ["Whiplash", "The Artist", "Moulin Rouge!"]
+  },
+  {
+    "title": "Mad Max: Fury Road",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2015,
+    "rating": 8.1,
+    "similar": ["Mad Max 2", "Dredd", "The Road Warrior"]
+  },
+  {
+    "title": "Dead Poets Society",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama"],
+    "year": 1989,
+    "rating": 8.1,
+    "similar": ["Good Will Hunting", "The Pursuit of Happyness", "Freedom Writers"]
+  },
+  {
+    "title": "The Truman Show",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama"],
+    "year": 1998,
+    "rating": 8.2,
+    "similar": ["Eternal Sunshine of the Spotless Mind", "Pleasantville", "Gattaca"]
+  },
+  {
+    "title": "Raiders of the Lost Ark",
+    "type": "Movie",
+    "genres": ["Action", "Adventure"],
+    "year": 1981,
+    "rating": 8.4,
+    "similar": ["Indiana Jones and the Last Crusade", "The Mummy", "National Treasure"]
+  },
+  {
+    "title": "Blade Runner 2049",
+    "type": "Movie",
+    "genres": ["Action", "Drama", "Mystery"],
+    "year": 2017,
+    "rating": 8.0,
+    "similar": ["Blade Runner", "Dune", "Arrival"]
+  },
+  {
+    "title": "Toy Story",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Comedy"],
+    "year": 1995,
+    "rating": 8.3,
+    "similar": ["Toy Story 3", "Monsters, Inc.", "Finding Nemo"]
+  },
+  {
+    "title": "The Sixth Sense",
+    "type": "Movie",
+    "genres": ["Drama", "Mystery", "Thriller"],
+    "year": 1999,
+    "rating": 8.1,
+    "similar": ["Signs", "Unbreakable", "The Others"]
+  },
+  {
+    "title": "The Social Network",
+    "type": "Movie",
+    "genres": ["Biography", "Drama"],
+    "year": 2010,
+    "rating": 7.7,
+    "similar": ["Steve Jobs", "The Big Short", "Moneyball"]
+  },
+  {
+    "title": "The Shining",
+    "type": "Movie",
+    "genres": ["Drama", "Horror"],
+    "year": 1980,
+    "rating": 8.4,
+    "similar": ["Doctor Sleep", "Hereditary", "The Exorcist"]
+  },
+  {
+    "title": "Inglourious Basterds",
+    "type": "Movie",
+    "genres": ["Adventure", "Drama", "War"],
+    "year": 2009,
+    "rating": 8.3,
+    "similar": ["Django Unchained", "Once Upon a Time in Hollywood", "The Dirty Dozen"]
+  },
+  {
+    "title": "Forrest Gump",
+    "type": "Movie",
+    "genres": ["Drama", "Romance"],
+    "year": 1994,
+    "rating": 8.8,
+    "similar": ["The Curious Case of Benjamin Button", "Cast Away", "The Green Mile"]
+  },
+  {
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2001,
+    "rating": 8.8,
+    "similar": ["The Two Towers", "The Hobbit", "Willow"]
+  },
+  {
+    "title": "The Lord of the Rings: The Two Towers",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2002,
+    "rating": 8.8,
+    "similar": ["The Fellowship of the Ring", "The Return of the King", "Narnia"]
+  },
+  {
+    "title": "The Lord of the Rings: The Return of the King",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2003,
+    "rating": 9.0,
+    "similar": ["The Two Towers", "The Hobbit", "Ben-Hur"]
+  },
+  {
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "type": "Movie",
+    "genres": ["Adventure", "Family", "Fantasy"],
+    "year": 2001,
+    "rating": 7.6,
+    "similar": ["The Chamber of Secrets", "Fantastic Beasts", "Percy Jackson"]
+  },
+  {
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "type": "Movie",
+    "genres": ["Adventure", "Fantasy"],
+    "year": 2011,
+    "rating": 8.1,
+    "similar": ["The Half-Blood Prince", "The Prisoner of Azkaban", "The Chronicles of Narnia"]
+  },
+  {
+    "title": "Star Wars: Episode IV - A New Hope",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "year": 1977,
+    "rating": 8.6,
+    "similar": ["The Empire Strikes Back", "Rogue One", "Guardians of the Galaxy"]
+  },
+  {
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "year": 1980,
+    "rating": 8.7,
+    "similar": ["A New Hope", "Return of the Jedi", "The Force Awakens"]
+  },
+  {
+    "title": "Jurassic Park",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 1993,
+    "rating": 8.2,
+    "similar": ["The Lost World", "Jaws", "King Kong"]
+  },
+  {
+    "title": "The Avengers",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2012,
+    "rating": 8.0,
+    "similar": ["Avengers: Age of Ultron", "Guardians of the Galaxy", "The Justice League"]
+  },
+  {
+    "title": "Guardians of the Galaxy",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Comedy"],
+    "year": 2014,
+    "rating": 8.0,
+    "similar": ["Vol. 2", "Thor: Ragnarok", "The Suicide Squad"]
+  },
+  {
+    "title": "Black Panther",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2018,
+    "rating": 7.3,
+    "similar": ["Captain America: Civil War", "Avengers: Infinity War", "The Lion King"]
+  },
+  {
+    "title": "Spider-Man: Into the Spider-Verse",
+    "type": "Movie",
+    "genres": ["Animation", "Action", "Adventure"],
+    "year": 2018,
+    "rating": 8.4,
+    "similar": ["Spider-Man: No Way Home", "The Lego Movie", "Big Hero 6"]
+  },
+  {
+    "title": "The Incredibles",
+    "type": "Movie",
+    "genres": ["Animation", "Action", "Adventure"],
+    "year": 2004,
+    "rating": 8.0,
+    "similar": ["The Incredibles 2", "Sky High", "Megamind"]
+  },
+  {
+    "title": "Finding Nemo",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Comedy"],
+    "year": 2003,
+    "rating": 8.2,
+    "similar": ["Finding Dory", "Shark Tale", "A Shark's Tale"]
+  },
+  {
+    "title": "Up",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Comedy"],
+    "year": 2009,
+    "rating": 8.3,
+    "similar": ["Coco", "Inside Out", "Wall-E"]
+  },
+  {
+    "title": "Inside Out",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Comedy"],
+    "year": 2015,
+    "rating": 8.1,
+    "similar": ["Soul", "Coco", "Toy Story"]
+  },
+  {
+    "title": "Coco",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Family"],
+    "year": 2017,
+    "rating": 8.4,
+    "similar": ["The Book of Life", "Encanto", "Moana"]
+  },
+  {
+    "title": "Zootopia",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Comedy"],
+    "year": 2016,
+    "rating": 8.0,
+    "similar": ["The Bad Guys", "Sing", "Bolt"]
+  },
+  {
+    "title": "Frozen",
+    "type": "Movie",
+    "genres": ["Animation", "Adventure", "Comedy"],
+    "year": 2013,
+    "rating": 7.4,
+    "similar": ["Frozen II", "Tangled", "Moana"]
+  },
+  {
+    "title": "The Hangover",
+    "type": "Movie",
+    "genres": ["Comedy"],
+    "year": 2009,
+    "rating": 7.7,
+    "similar": ["Bridesmaids", "Superbad", "Old School"]
+  },
+  {
+    "title": "Superbad",
+    "type": "Movie",
+    "genres": ["Comedy"],
+    "year": 2007,
+    "rating": 7.6,
+    "similar": ["Pineapple Express", "21 Jump Street", "Booksmart"]
+  },
+  {
+    "title": "Bridesmaids",
+    "type": "Movie",
+    "genres": ["Comedy", "Romance"],
+    "year": 2011,
+    "rating": 6.8,
+    "similar": ["The Hangover", "Girls Trip", "Bad Moms"]
+  },
+  {
+    "title": "Anchorman: The Legend of Ron Burgundy",
+    "type": "Movie",
+    "genres": ["Comedy"],
+    "year": 2004,
+    "rating": 7.1,
+    "similar": ["Talladega Nights", "Step Brothers", "The Other Guys"]
+  },
+  {
+    "title": "21 Jump Street",
+    "type": "Movie",
+    "genres": ["Action", "Comedy", "Crime"],
+    "year": 2012,
+    "rating": 7.2,
+    "similar": ["22 Jump Street", "Men in Black", "Ride Along"]
+  },
+  {
+    "title": "Step Brothers",
+    "type": "Movie",
+    "genres": ["Comedy"],
+    "year": 2008,
+    "rating": 6.9,
+    "similar": ["Talladega Nights", "Anchorman", "Daddy's Home"]
+  },
+  {
+    "title": "Dumb and Dumber",
+    "type": "Movie",
+    "genres": ["Comedy"],
+    "year": 1994,
+    "rating": 7.3,
+    "similar": ["Ace Ventura", "There's Something About Mary", "Me, Myself & Irene"]
+  },
+  {
+    "title": "There's Something About Mary",
+    "type": "Movie",
+    "genres": ["Comedy", "Romance"],
+    "year": 1998,
+    "rating": 7.1,
+    "similar": ["Dumb and Dumber", "Me, Myself & Irene", "Shallow Hal"]
+  },
+  {
+    "title": "Airplane!",
+    "type": "Movie",
+    "genres": ["Comedy"],
+    "year": 1980,
+    "rating": 7.7,
+    "similar": ["The Naked Gun", "Top Secret!", "Spaceballs"]
+  },
+  {
+    "title": "Monty Python and the Holy Grail",
+    "type": "Movie",
+    "genres": ["Adventure", "Comedy", "Fantasy"],
+    "year": 1975,
+    "rating": 8.2,
+    "similar": ["Life of Brian", "The Meaning of Life", "Robin Hood: Men in Tights"]
+  },
+  {
+    "title": "Ghostbusters",
+    "type": "Movie",
+    "genres": ["Action", "Comedy", "Fantasy"],
+    "year": 1984,
+    "rating": 7.8,
+    "similar": ["Men in Black", "Beetlejuice", "The 'Burbs"]
+  },
+  {
+    "title": "Groundhog Day",
+    "type": "Movie",
+    "genres": ["Comedy", "Fantasy", "Romance"],
+    "year": 1993,
+    "rating": 8.0,
+    "similar": ["Edge of Tomorrow", "Palm Springs", "The Map of Tiny Perfect Things"]
+  },
+  {
+    "title": "Mean Girls",
+    "type": "Movie",
+    "genres": ["Comedy"],
+    "year": 2004,
+    "rating": 7.1,
+    "similar": ["Clueless", "Easy A", "Heathers"]
+  },
+  {
+    "title": "Legally Blonde",
+    "type": "Movie",
+    "genres": ["Comedy", "Romance"],
+    "year": 2001,
+    "rating": 6.4,
+    "similar": ["Miss Congeniality", "The Devil Wears Prada", "13 Going on 30"]
+  },
+  {
+    "title": "The Devil Wears Prada",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama"],
+    "year": 2006,
+    "rating": 6.9,
+    "similar": ["Legally Blonde", "The Intern", "Morning Glory"]
+  },
+  {
+    "title": "Pretty Woman",
+    "type": "Movie",
+    "genres": ["Comedy", "Romance"],
+    "year": 1990,
+    "rating": 7.0,
+    "similar": ["Runaway Bride", "Notting Hill", "My Best Friend's Wedding"]
+  },
+  {
+    "title": "Notting Hill",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama", "Romance"],
+    "year": 1999,
+    "rating": 7.1,
+    "similar": ["Love Actually", "Four Weddings and a Funeral", "The Holiday"]
+  },
+  {
+    "title": "Love Actually",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama", "Romance"],
+    "year": 2003,
+    "rating": 7.6,
+    "similar": ["The Holiday", "Valentine's Day", "New Year's Eve"]
+  },
+  {
+    "title": "Crazy, Stupid, Love.",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama", "Romance"],
+    "year": 2011,
+    "rating": 7.4,
+    "similar": ["The Proposal", "Friends with Benefits", "No Strings Attached"]
+  },
+  {
+    "title": "The Proposal",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama", "Romance"],
+    "year": 2009,
+    "rating": 6.7,
+    "similar": ["27 Dresses", "The Wedding Date", "How to Lose a Guy in 10 Days"]
+  },
+  {
+    "title": "10 Things I Hate About You",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama", "Romance"],
+    "year": 1999,
+    "rating": 7.3,
+    "similar": ["She's the Man", "Clueless", "Easy A"]
+  },
+  {
+    "title": "Titanic",
+    "type": "Movie",
+    "genres": ["Drama", "Romance"],
+    "year": 1997,
+    "rating": 7.9,
+    "similar": ["The Notebook", "A Walk to Remember", "Pearl Harbor"]
+  },
+  {
+    "title": "The Notebook",
+    "type": "Movie",
+    "genres": ["Drama", "Romance"],
+    "year": 2004,
+    "rating": 7.8,
+    "similar": ["A Walk to Remember", "Dear John", "The Lucky One"]
+  },
+  {
+    "title": "A Walk to Remember",
+    "type": "Movie",
+    "genres": ["Drama", "Romance"],
+    "year": 2002,
+    "rating": 7.3,
+    "similar": ["The Notebook", "The Last Song", "If I Stay"]
+  },
+  {
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "type": "Movie",
+    "genres": ["Drama", "Romance", "Sci-Fi"],
+    "year": 2004,
+    "rating": 8.3,
+    "similar": ["Her", "500 Days of Summer", "The Truman Show"]
+  },
+  {
+    "title": "Her",
+    "type": "Movie",
+    "genres": ["Drama", "Romance", "Sci-Fi"],
+    "year": 2013,
+    "rating": 8.0,
+    "similar": ["Eternal Sunshine", "Lost in Translation", "Lars and the Real Girl"]
+  },
+  {
+    "title": "La La Land",
+    "type": "Movie",
+    "genres": ["Comedy", "Drama", "Music"],
+    "year": 2016,
+    "rating": 8.0,
+    "similar": ["Whiplash", "The Artist", "Moulin Rouge!"]
+  },
+  {
+    "title": "Moulin Rouge!",
+    "type": "Movie",
+    "genres": ["Drama", "Musical", "Romance"],
+    "year": 2001,
+    "rating": 7.6,
+    "similar": ["Chicago", "The Greatest Showman", "La La Land"]
+  },
+  {
+    "title": "Chicago",
+    "type": "Movie",
+    "genres": ["Comedy", "Crime", "Musical"],
+    "year": 2002,
+    "rating": 7.1,
+    "similar": ["Cabaret", "Moulin Rouge!", "Dreamgirls"]
+  },
+  {
+    "title": "The Greatest Showman",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Musical"],
+    "year": 2017,
+    "rating": 7.5,
+    "similar": ["Moulin Rouge!", "Les Misérables", "Into the Woods"]
+  },
+  {
+    "title": "Les Misérables",
+    "type": "Movie",
+    "genres": ["Drama", "History", "Musical"],
+    "year": 2012,
+    "rating": 7.5,
+    "similar": ["The Phantom of the Opera", "Sweeney Todd", "The Greatest Showman"]
+  },
+  {
+    "title": "The Sound of Music",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Family"],
+    "year": 1965,
+    "rating": 8.0,
+    "similar": ["Mary Poppins", "My Fair Lady", "Chitty Chitty Bang Bang"]
+  },
+  {
+    "title": "Mary Poppins",
+    "type": "Movie",
+    "genres": ["Comedy", "Family", "Fantasy"],
+    "year": 1964,
+    "rating": 7.8,
+    "similar": ["The Sound of Music", "Chitty Chitty Bang Bang", "Bedknobs and Broomsticks"]
+  },
+  {
+    "title": "The Wizard of Oz",
+    "type": "Movie",
+    "genres": ["Adventure", "Family", "Fantasy"],
+    "year": 1939,
+    "rating": 8.1,
+    "similar": ["Alice in Wonderland", "Willy Wonka", "Return to Oz"]
+  },
+  {
+    "title": "Gone with the Wind",
+    "type": "Movie",
+    "genres": ["Drama", "History", "Romance"],
+    "year": 1939,
+    "rating": 8.2,
+    "similar": ["Doctor Zhivago", "The English Patient", "Titanic"]
+  },
+  {
+    "title": "Casablanca",
+    "type": "Movie",
+    "genres": ["Drama", "Romance", "War"],
+    "year": 1942,
+    "rating": 8.5,
+    "similar": ["Notorious", "To Have and Have Not", "The Maltese Falcon"]
+  },
+  {
+    "title": "Psycho",
+    "type": "Movie",
+    "genres": ["Horror", "Mystery", "Thriller"],
+    "year": 1960,
+    "rating": 8.5,
+    "similar": ["The Birds", "Vertigo", "Bates Motel"]
+  },
+  {
+    "title": "The Exorcist",
+    "type": "Movie",
+    "genres": ["Horror"],
+    "year": 1973,
+    "rating": 8.1,
+    "similar": ["The Omen", "The Conjuring", "Hereditary"]
+  },
+  {
+    "title": "Halloween",
+    "type": "Movie",
+    "genres": ["Horror"],
+    "year": 1978,
+    "rating": 7.7,
+    "similar": ["Friday the 13th", "A Nightmare on Elm Street", "Scream"]
+  },
+  {
+    "title": "A Nightmare on Elm Street",
+    "type": "Movie",
+    "genres": ["Horror"],
+    "year": 1984,
+    "rating": 7.5,
+    "similar": ["Friday the 13th", "Halloween", "Child's Play"]
+  },
+  {
+    "title": "Scream",
+    "type": "Movie",
+    "genres": ["Horror", "Mystery"],
+    "year": 1996,
+    "rating": 7.4,
+    "similar": ["I Know What You Did Last Summer", "Urban Legend", "The Faculty"]
+  },
+  {
+    "title": "The Ring",
+    "type": "Movie",
+    "genres": ["Horror", "Mystery"],
+    "year": 2002,
+    "rating": 7.1,
+    "similar": ["The Grudge", "Dark Water", "It Follows"]
+  },
+  {
+    "title": "Get Out",
+    "type": "Movie",
+    "genres": ["Horror", "Mystery", "Thriller"],
+    "year": 2017,
+    "rating": 7.7,
+    "similar": ["Us", "Nope", "The Invisible Man"]
+  },
+  {
+    "title": "A Quiet Place",
+    "type": "Movie",
+    "genres": ["Drama", "Horror", "Sci-Fi"],
+    "year": 2018,
+    "rating": 7.5,
+    "similar": ["Bird Box", "The Silence", "It Comes at Night"]
+  },
+  {
+    "title": "Hereditary",
+    "type": "Movie",
+    "genres": ["Drama", "Horror", "Mystery"],
+    "year": 2018,
+    "rating": 7.3,
+    "similar": ["Midsommar", "The Witch", "The Babadook"]
+  },
+  {
+    "title": "The Conjuring",
+    "type": "Movie",
+    "genres": ["Horror", "Mystery", "Thriller"],
+    "year": 2013,
+    "rating": 7.5,
+    "similar": ["Annabelle", "Insidious", "The Nun"]
+  },
+  {
+    "title": "It",
+    "type": "Movie",
+    "genres": ["Horror"],
+    "year": 2017,
+    "rating": 7.3,
+    "similar": ["It Chapter Two", "Stranger Things", "Stand by Me"]
+  },
+  {
+    "title": "The Babadook",
+    "type": "Movie",
+    "genres": ["Drama", "Horror"],
+    "year": 2014,
+    "rating": 6.8,
+    "similar": ["The Witch", "Hereditary", "It Follows"]
+  },
+  {
+    "title": "Train to Busan",
+    "type": "Movie",
+    "genres": ["Action", "Horror", "Thriller"],
+    "year": 2016,
+    "rating": 7.6,
+    "similar": ["World War Z", "#Alive", "Peninsula"]
+  },
+  {
+    "title": "Alien",
+    "type": "Movie",
+    "genres": ["Horror", "Sci-Fi"],
+    "year": 1979,
+    "rating": 8.5,
+    "similar": ["Aliens", "The Thing", "Event Horizon"]
+  },
+  {
+    "title": "Aliens",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 1986,
+    "rating": 8.4,
+    "similar": ["Alien", "Predator", "Terminator 2"]
+  },
+  {
+    "title": "Predator",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 1987,
+    "rating": 7.8,
+    "similar": ["Alien", "The Terminator", "Commando"]
+  },
+  {
+    "title": "The Thing",
+    "type": "Movie",
+    "genres": ["Horror", "Mystery", "Sci-Fi"],
+    "year": 1982,
+    "rating": 8.2,
+    "similar": ["Alien", "The Fly", "Invasion of the Body Snatchers"]
+  },
+  {
+    "title": "Blade Runner",
+    "type": "Movie",
+    "genres": ["Action", "Drama", "Sci-Fi"],
+    "year": 1982,
+    "rating": 8.1,
+    "similar": ["Blade Runner 2049", "Dune", "The Matrix"]
+  },
+  {
+    "title": "2001: A Space Odyssey",
+    "type": "Movie",
+    "genres": ["Adventure", "Sci-Fi"],
+    "year": 1968,
+    "rating": 8.3,
+    "similar": ["Interstellar", "Solaris", "Gravity"]
+  },
+  {
+    "title": "The Martian",
+    "type": "Movie",
+    "genres": ["Adventure", "Drama", "Sci-Fi"],
+    "year": 2015,
+    "rating": 8.0,
+    "similar": ["Gravity", "Interstellar", "Cast Away"]
+  },
+  {
+    "title": "Arrival",
+    "type": "Movie",
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "year": 2016,
+    "rating": 7.9,
+    "similar": ["Contact", "Interstellar", "Annihilation"]
+  },
+  {
+    "title": "District 9",
+    "type": "Movie",
+    "genres": ["Action", "Sci-Fi", "Thriller"],
+    "year": 2009,
+    "rating": 7.9,
+    "similar": ["Elysium", "Chappie", "The Fly"]
+  },
+  {
+    "title": "Children of Men",
+    "type": "Movie",
+    "genres": ["Drama", "Sci-Fi", "Thriller"],
+    "year": 2006,
+    "rating": 7.9,
+    "similar": ["28 Days Later", "The Road", "V for Vendetta"]
+  },
+  {
+    "title": "Snowpiercer",
+    "type": "Movie",
+    "genres": ["Action", "Drama", "Sci-Fi"],
+    "year": 2013,
+    "rating": 7.1,
+    "similar": ["Parasite", "The Platform", "Mad Max: Fury Road"]
+  },
+  {
+    "title": "The Fifth Element",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 1997,
+    "rating": 7.7,
+    "similar": ["Valerian", "Starship Troopers", "Total Recall"]
+  },
+  {
+    "title": "Total Recall",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 1990,
+    "rating": 7.5,
+    "similar": ["The Running Man", "RoboCop", "Minority Report"]
+  },
+  {
+    "title": "Minority Report",
+    "type": "Movie",
+    "genres": ["Action", "Crime", "Mystery"],
+    "year": 2002,
+    "rating": 7.6,
+    "similar": ["Total Recall", "Blade Runner", "The Bourne Identity"]
+  },
+  {
+    "title": "The Bourne Identity",
+    "type": "Movie",
+    "genres": ["Action", "Mystery", "Thriller"],
+    "year": 2002,
+    "rating": 7.9,
+    "similar": ["Mission: Impossible", "Jack Reacher", "Salt"]
+  },
+  {
+    "title": "Mission: Impossible - Fallout",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Thriller"],
+    "year": 2018,
+    "rating": 7.7,
+    "similar": ["John Wick", "The Bourne Ultimatum", "Skyfall"]
+  },
+  {
+    "title": "John Wick",
+    "type": "Movie",
+    "genres": ["Action", "Crime", "Thriller"],
+    "year": 2014,
+    "rating": 7.4,
+    "similar": ["The Equalizer", "Taken", "Nobody"]
+  },
+  {
+    "title": "Die Hard",
+    "type": "Movie",
+    "genres": ["Action", "Thriller"],
+    "year": 1988,
+    "rating": 8.2,
+    "similar": ["Lethal Weapon", "Speed", "The Rock"]
+  },
+  {
+    "title": "Lethal Weapon",
+    "type": "Movie",
+    "genres": ["Action", "Comedy", "Crime"],
+    "year": 1987,
+    "rating": 7.6,
+    "similar": ["Bad Boys", "Rush Hour", "48 Hrs."]
+  },
+  {
+    "title": "Bad Boys",
+    "type": "Movie",
+    "genres": ["Action", "Comedy", "Crime"],
+    "year": 1995,
+    "rating": 6.8,
+    "similar": ["Rush Hour", "Lethal Weapon", "21 Jump Street"]
+  },
+  {
+    "title": "Rush Hour",
+    "type": "Movie",
+    "genres": ["Action", "Comedy", "Crime"],
+    "year": 1998,
+    "rating": 7.0,
+    "similar": ["Shanghai Noon", "The Medallion", "Police Story"]
+  },
+  {
+    "title": "Indiana Jones and the Raiders of the Lost Ark",
+    "type": "Movie",
+    "genres": ["Action", "Adventure"],
+    "year": 1981,
+    "rating": 8.4,
+    "similar": ["The Mummy", "National Treasure", "Romancing the Stone"]
+  },
+  {
+    "title": "Pirates of the Caribbean: The Curse of the Black Pearl",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "year": 2003,
+    "rating": 8.0,
+    "similar": ["The Mummy", "Master and Commander", "Stardust"]
+  },
+  {
+    "title": "The Mummy",
+    "type": "Movie",
+    "genres": ["Action", "Adventure", "Fantasy"],
+    "year": 1999,
+    "rating": 7.1,
+    "similar": ["Indiana Jones", "Pirates of the Caribbean", "Van Helsing"]
+  },
+  {
+    "title": "Jaws",
+    "type": "Movie",
+    "genres": ["Adventure", "Thriller"],
+    "year": 1975,
+    "rating": 8.0,
+    "similar": ["Jurassic Park", "The Meg", "Deep Blue Sea"]
+  },
+  {
+    "title": "Braveheart",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "History"],
+    "year": 1995,
+    "rating": 8.3,
+    "similar": ["Gladiator", "The Last of the Mohicans", "Troy"]
+  },
+  {
+    "title": "Troy",
+    "type": "Movie",
+    "genres": ["Drama"],
+    "year": 2004,
+    "rating": 7.3,
+    "similar": ["Gladiator", "300", "Alexander"]
+  },
+  {
+    "title": "300",
+    "type": "Movie",
+    "genres": ["Action", "Drama"],
+    "year": 2006,
+    "rating": 7.6,
+    "similar": ["Gladiator", "Troy", "The Immortals"]
+  },
+  {
+    "title": "Schindler's List",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "History"],
+    "year": 1993,
+    "rating": 9.0,
+    "similar": ["The Pianist", "Life Is Beautiful", "The Boy in the Striped Pajamas"]
+  },
+  {
+    "title": "Saving Private Ryan",
+    "type": "Movie",
+    "genres": ["Drama", "War"],
+    "year": 1998,
+    "rating": 8.6,
+    "similar": ["Hacksaw Ridge", "Dunkirk", "Fury"]
+  },
+  {
+    "title": "Dunkirk",
+    "type": "Movie",
+    "genres": ["Action", "Drama", "History"],
+    "year": 2017,
+    "rating": 7.8,
+    "similar": ["1917", "The Darkest Hour", "Saving Private Ryan"]
+  },
+  {
+    "title": "1917",
+    "type": "Movie",
+    "genres": ["Drama", "War"],
+    "year": 2019,
+    "rating": 8.2,
+    "similar": ["Dunkirk", "Saving Private Ryan", "Hacksaw Ridge"]
+  },
+  {
+    "title": "Hacksaw Ridge",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "History"],
+    "year": 2016,
+    "rating": 8.1,
+    "similar": ["Saving Private Ryan", "Unbroken", "Fury"]
+  },
+  {
+    "title": "Apocalypse Now",
+    "type": "Movie",
+    "genres": ["Drama", "Mystery", "War"],
+    "year": 1979,
+    "rating": 8.4,
+    "similar": ["Platoon", "Full Metal Jacket", "The Deer Hunter"]
+  },
+  {
+    "title": "Platoon",
+    "type": "Movie",
+    "genres": ["Drama", "War"],
+    "year": 1986,
+    "rating": 8.1,
+    "similar": ["Full Metal Jacket", "Apocalypse Now", "Born on the Fourth of July"]
+  },
+  {
+    "title": "Full Metal Jacket",
+    "type": "Movie",
+    "genres": ["Drama", "War"],
+    "year": 1987,
+    "rating": 8.3,
+    "similar": ["Platoon", "Apocalypse Now", "Jarhead"]
+  },
+  {
+    "title": "The Hurt Locker",
+    "type": "Movie",
+    "genres": ["Drama", "Thriller", "War"],
+    "year": 2008,
+    "rating": 7.5,
+    "similar": ["American Sniper", "Zero Dark Thirty", "Lone Survivor"]
+  },
+  {
+    "title": "Zero Dark Thirty",
+    "type": "Movie",
+    "genres": ["Drama", "History", "Thriller"],
+    "year": 2012,
+    "rating": 7.4,
+    "similar": ["The Hurt Locker", "American Sniper", "Argo"]
+  },
+  {
+    "title": "Argo",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Thriller"],
+    "year": 2012,
+    "rating": 7.7,
+    "similar": ["Zero Dark Thirty", "The Town", "Captain Phillips"]
+  },
+  {
+    "title": "Captain Phillips",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Thriller"],
+    "year": 2013,
+    "rating": 7.8,
+    "similar": ["Argo", "Zero Dark Thirty", "Sully"]
+  },
+  {
+    "title": "The Imitation Game",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Thriller"],
+    "year": 2014,
+    "rating": 8.0,
+    "similar": ["A Beautiful Mind", "The Theory of Everything", "The King's Speech"]
+  },
+  {
+    "title": "A Beautiful Mind",
+    "type": "Movie",
+    "genres": ["Biography", "Drama"],
+    "year": 2001,
+    "rating": 8.2,
+    "similar": ["The Imitation Game", "Good Will Hunting", "The Theory of Everything"]
+  },
+  {
+    "title": "The Theory of Everything",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Romance"],
+    "year": 2014,
+    "rating": 7.7,
+    "similar": ["A Beautiful Mind", "The Imitation Game", "The King's Speech"]
+  },
+  {
+    "title": "The King's Speech",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "History"],
+    "year": 2010,
+    "rating": 8.0,
+    "similar": ["The Queen", "Darkest Hour", "The Crown"]
+  },
+  {
+    "title": "The Pursuit of Happyness",
+    "type": "Movie",
+    "genres": ["Biography", "Drama"],
+    "year": 2006,
+    "rating": 8.0,
+    "similar": ["Forrest Gump", "The Shawshank Redemption", "Moneyball"]
+  },
+  {
+    "title": "Moneyball",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Sport"],
+    "year": 2011,
+    "rating": 7.6,
+    "similar": ["The Social Network", "The Blind Side", "42"]
+  },
+  {
+    "title": "The Blind Side",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Sport"],
+    "year": 2009,
+    "rating": 7.6,
+    "similar": ["Remember the Titans", "Friday Night Lights", "We Are Marshall"]
+  },
+  {
+    "title": "Remember the Titans",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Sport"],
+    "year": 2000,
+    "rating": 7.8,
+    "similar": ["Friday Night Lights", "We Are Marshall", "The Blind Side"]
+  },
+  {
+    "title": "Rocky",
+    "type": "Movie",
+    "genres": ["Drama", "Sport"],
+    "year": 1976,
+    "rating": 8.1,
+    "similar": ["Creed", "Raging Bull", "The Fighter"]
+  },
+  {
+    "title": "Raging Bull",
+    "type": "Movie",
+    "genres": ["Biography", "Drama", "Sport"],
+    "year": 1980,
+    "rating": 8.2,
+    "similar": ["Goodfellas", "Taxi Driver", "The Irishman"]
+  },
+    {
+    "title": "Breaking Bad",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2008,
+    "rating": 9.5,
+    "similar": ["Better Call Saul", "Ozark", "Narcos"]
+  },
+  {
+    "title": "Game of Thrones",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2011,
+    "rating": 9.2,
+    "similar": ["House of the Dragon", "The Witcher", "Vikings"]
+  },
+  {
+    "title": "Stranger Things",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Horror"],
+    "year": 2016,
+    "rating": 8.7,
+    "similar": ["Dark", "Locke & Key", "The OA"]
+  },
+  {
+    "title": "The Wire",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2002,
+    "rating": 9.3,
+    "similar": ["The Sopranos", "True Detective", "We Own This City"]
+  },
+  {
+    "title": "The Sopranos",
+    "type": "Series",
+    "genres": ["Crime", "Drama"],
+    "year": 1999,
+    "rating": 9.2,
+    "similar": ["The Wire", "Boardwalk Empire", "Peaky Blinders"]
+  },
+  {
+    "title": "Friends",
+    "type": "Series",
+    "genres": ["Comedy", "Romance"],
+    "year": 1994,
+    "rating": 8.9,
+    "similar": ["How I Met Your Mother", "The Big Bang Theory", "New Girl"]
+  },
+  {
+    "title": "Sherlock",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2010,
+    "rating": 9.1,
+    "similar": ["Elementary", "Luther", "True Detective"]
+  },
+  {
+    "title": "The Office (US)",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2005,
+    "rating": 9.0,
+    "similar": ["Parks and Recreation", "Brooklyn Nine-Nine", "The Good Place"]
+  },
+  {
+    "title": "Planet Earth",
+    "type": "Series",
+    "genres": ["Documentary"],
+    "year": 2006,
+    "rating": 9.4,
+    "similar": ["Blue Planet", "Our Planet", "Cosmos"]
+  },
+  {
+    "title": "True Detective",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2014,
+    "rating": 9.0,
+    "similar": ["Mindhunter", "The Sinner", "Sharp Objects"]
+  },
+  {
+    "title": "Band of Brothers",
+    "type": "Series",
+    "genres": ["Drama", "History", "War"],
+    "year": 2001,
+    "rating": 9.4,
+    "similar": ["The Pacific", "Generation Kill", "Saving Private Ryan"]
+  },
+  {
+    "title": "Chernobyl",
+    "type": "Series",
+    "genres": ["Drama", "History", "Thriller"],
+    "year": 2019,
+    "rating": 9.4,
+    "similar": ["Dark Waters", "The Report", "The Looming Tower"]
+  },
+  {
+    "title": "The Crown",
+    "type": "Series",
+    "genres": ["Biography", "Drama", "History"],
+    "year": 2016,
+    "rating": 8.7,
+    "similar": ["The Queen", "The King's Speech", "Victoria"]
+  },
+  {
+    "title": "Narcos",
+    "type": "Series",
+    "genres": ["Biography", "Crime", "Drama"],
+    "year": 2015,
+    "rating": 8.8,
+    "similar": ["Narcos: Mexico", "El Chapo", "ZeroZeroZero"]
+  },
+  {
+    "title": "Black Mirror",
+    "type": "Series",
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "year": 2011,
+    "rating": 8.8,
+    "similar": ["Twilight Zone", "Electric Dreams", "Devs"]
+  },
+  {
+    "title": "The Mandalorian",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2019,
+    "rating": 8.8,
+    "similar": ["The Book of Boba Fett", "Obi-Wan Kenobi", "Firefly"]
+  },
+  {
+    "title": "The Witcher",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2019,
+    "rating": 8.0,
+    "similar": ["Game of Thrones", "The Last Kingdom", "The Wheel of Time"]
+  },
+  {
+    "title": "Daredevil",
+    "type": "Series",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 2015,
+    "rating": 8.6,
+    "similar": ["The Punisher", "Jessica Jones", "Luke Cage"]
+  },
+  {
+    "title": "The Boys",
+    "type": "Series",
+    "genres": ["Action", "Comedy", "Crime"],
+    "year": 2019,
+    "rating": 8.7,
+    "similar": ["Invincible", "Umbrella Academy", "Doom Patrol"]
+  },
+  {
+    "title": "Money Heist",
+    "type": "Series",
+    "genres": ["Action", "Crime", "Mystery"],
+    "year": 2017,
+    "rating": 8.3,
+    "similar": ["Lupin", "White Lines", "Sky Rojo"]
+  },
+  {
+    "title": "Dark",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2017,
+    "rating": 8.8,
+    "similar": ["1899", "The OA", "Stranger Things"]
+  },
+  {
+    "title": "The Queen's Gambit",
+    "type": "Series",
+    "genres": ["Drama"],
+    "year": 2020,
+    "rating": 8.6,
+    "similar": ["Godless", "The Crown", "Mozart in the Jungle"]
+  },
+  {
+    "title": "Mindhunter",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2017,
+    "rating": 8.6,
+    "similar": ["True Detective", "Hannibal", "Manhunt: Unabomber"]
+  },
+  {
+    "title": "Peaky Blinders",
+    "type": "Series",
+    "genres": ["Crime", "Drama"],
+    "year": 2013,
+    "rating": 8.8,
+    "similar": ["Boardwalk Empire", "The Sopranos", "Gangs of London"]
+  },
+  {
+    "title": "The Umbrella Academy",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Comedy"],
+    "year": 2019,
+    "rating": 8.0,
+    "similar": ["The Boys", "Doom Patrol", "Misfits"]
+  },
+  {
+    "title": "The Haunting of Hill House",
+    "type": "Series",
+    "genres": ["Drama", "Horror", "Mystery"],
+    "year": 2018,
+    "rating": 8.6,
+    "similar": ["The Haunting of Bly Manor", "Midnight Mass", "American Horror Story"]
+  },
+  {
+    "title": "Fargo",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2014,
+    "rating": 8.9,
+    "similar": ["True Detective", "No Country for Old Men", "The Killing"]
+  },
+  {
+    "title": "Westworld",
+    "type": "Series",
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "year": 2016,
+    "rating": 8.6,
+    "similar": ["Altered Carbon", "The Peripheral", "Raised by Wolves"]
+  },
+  {
+    "title": "The Last of Us",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2023,
+    "rating": 8.8,
+    "similar": ["The Walking Dead", "Station Eleven", "The Road"]
+  },
+  {
+    "title": "House of Cards",
+    "type": "Series",
+    "genres": ["Drama"],
+    "year": 2013,
+    "rating": 8.7,
+    "similar": ["Scandal", "Designated Survivor", "The West Wing"]
+  },
+  {
+    "title": "Orange Is the New Black",
+    "type": "Series",
+    "genres": ["Comedy", "Crime", "Drama"],
+    "year": 2013,
+    "rating": 8.1,
+    "similar": ["Wentworth", "Prison Break", "Shameless"]
+  },
+  {
+    "title": "The Marvelous Mrs. Maisel",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2017,
+    "rating": 8.7,
+    "similar": ["Gilmore Girls", "The Kominsky Method", "GLOW"]
+  },
+  {
+    "title": "Better Call Saul",
+    "type": "Series",
+    "genres": ["Crime", "Drama"],
+    "year": 2015,
+    "rating": 9.0,
+    "similar": ["Breaking Bad", "Ozark", "The Good Wife"]
+  },
+  {
+    "title": "Ozark",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2017,
+    "rating": 8.5,
+    "similar": ["Breaking Bad", "Narcos", "Bloodline"]
+  },
+  {
+    "title": "The Handmaid's Tale",
+    "type": "Series",
+    "genres": ["Drama", "Sci-Fi", "Thriller"],
+    "year": 2017,
+    "rating": 8.4,
+    "similar": ["The Man in the High Castle", "Years and Years", "Brave New World"]
+  },
+  {
+    "title": "The Expanse",
+    "type": "Series",
+    "genres": ["Adventure", "Drama", "Sci-Fi"],
+    "year": 2015,
+    "rating": 8.5,
+    "similar": ["Battlestar Galactica", "For All Mankind", "Altered Carbon"]
+  },
+  {
+    "title": "Succession",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2018,
+    "rating": 8.8,
+    "similar": ["Billions", "Industry", "Arrested Development"]
+  },
+  {
+    "title": "Barry",
+    "type": "Series",
+    "genres": ["Comedy", "Crime", "Drama"],
+    "year": 2018,
+    "rating": 8.4,
+    "similar": ["Killing Eve", "Mr. Inbetween", "Get Shorty"]
+  },
+  {
+    "title": "The Good Place",
+    "type": "Series",
+    "genres": ["Comedy", "Drama", "Fantasy"],
+    "year": 2016,
+    "rating": 8.2,
+    "similar": ["Upload", "The Office", "Parks and Recreation"]
+  },
+  {
+    "title": "Rick and Morty",
+    "type": "Series",
+    "genres": ["Animation", "Adventure", "Comedy"],
+    "year": 2013,
+    "rating": 9.1,
+    "similar": ["Solar Opposites", "Gravity Falls", "Final Space"]
+  },
+  {
+    "title": "BoJack Horseman",
+    "type": "Series",
+    "genres": ["Animation", "Comedy", "Drama"],
+    "year": 2014,
+    "rating": 8.8,
+    "similar": ["Tuca & Bertie", "Undone", "Flaked"]
+  },
+  {
+    "title": "Arrested Development",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2003,
+    "rating": 8.7,
+    "similar": ["Community", "The Office", "It's Always Sunny in Philadelphia"]
+  },
+  {
+    "title": "Community",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2009,
+    "rating": 8.5,
+    "similar": ["Arrested Development", "The Good Place", "Scrubs"]
+  },
+  {
+    "title": "It's Always Sunny in Philadelphia",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2005,
+    "rating": 8.8,
+    "similar": ["Trailer Park Boys", "Workaholics", "The League"]
+  },
+  {
+    "title": "Parks and Recreation",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2009,
+    "rating": 8.6,
+    "similar": ["The Office", "30 Rock", "Brooklyn Nine-Nine"]
+  },
+  {
+    "title": "30 Rock",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2006,
+    "rating": 8.3,
+    "similar": ["Unbreakable Kimmy Schmidt", "The Office", "Veep"]
+  },
+  {
+    "title": "Veep",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2012,
+    "rating": 8.3,
+    "similar": ["The Thick of It", "Silicon Valley", "Arrested Development"]
+  },
+  {
+    "title": "Silicon Valley",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2014,
+    "rating": 8.5,
+    "similar": ["The IT Crowd", "Mythic Quest", "Halt and Catch Fire"]
+  },
+  {
+    "title": "Brooklyn Nine-Nine",
+    "type": "Series",
+    "genres": ["Comedy", "Crime"],
+    "year": 2013,
+    "rating": 8.4,
+    "similar": ["The Office", "Parks and Rec", "Superstore"]
+  },
+  {
+    "title": "The Big Bang Theory",
+    "type": "Series",
+    "genres": ["Comedy", "Romance"],
+    "year": 2007,
+    "rating": 8.2,
+    "similar": ["Young Sheldon", "How I Met Your Mother", "Friends"]
+  },
+  {
+    "title": "How I Met Your Mother",
+    "type": "Series",
+    "genres": ["Comedy", "Romance"],
+    "year": 2005,
+    "rating": 8.3,
+    "similar": ["Friends", "The Big Bang Theory", "New Girl"]
+  },
+  {
+    "title": "New Girl",
+    "type": "Series",
+    "genres": ["Comedy", "Romance"],
+    "year": 2011,
+    "rating": 7.7,
+    "similar": ["Friends", "How I Met Your Mother", "The Mindy Project"]
+  },
+  {
+    "title": "Schitt's Creek",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2015,
+    "rating": 8.5,
+    "similar": ["Arrested Development", "The Office", "Parks and Rec"]
+  },
+  {
+    "title": "Fleabag",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2016,
+    "rating": 8.7,
+    "similar": ["Crashing", "This Way Up", "Killing Eve"]
+  },
+  {
+    "title": "Atlanta",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2016,
+    "rating": 8.6,
+    "similar": ["Dave", "Master of None", "Insecure"]
+  },
+  {
+    "title": "Master of None",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2015,
+    "rating": 8.3,
+    "similar": ["Atlanta", "Louie", "Ramy"]
+  },
+  {
+    "title": "Insecure",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2016,
+    "rating": 7.9,
+    "similar": ["Girls", "Chewing Gum", "Insecure"]
+  },
+  {
+    "title": "The Office (UK)",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2001,
+    "rating": 8.5,
+    "similar": ["Extras", "Peep Show", "The Thick of It"]
+  },
+  {
+    "title": "Extras",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2005,
+    "rating": 8.3,
+    "similar": ["The Office (UK)", "Life's Too Short", "Hello Ladies"]
+  },
+  {
+    "title": "Peep Show",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2003,
+    "rating": 8.6,
+    "similar": ["The Inbetweeners", "That Mitchell and Webb Look", "Friday Night Dinner"]
+  },
+  {
+    "title": "The Inbetweeners",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2008,
+    "rating": 8.3,
+    "similar": ["Derry Girls", "Sex Education", "Fresh Meat"]
+  },
+  {
+    "title": "Derry Girls",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2018,
+    "rating": 8.5,
+    "similar": ["The Inbetweeners", "Freaks and Geeks", "Everything Sucks!"]
+  },
+  {
+    "title": "Sex Education",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2019,
+    "rating": 8.3,
+    "similar": ["The End of the F***ing World", "Big Mouth", "Everything Sucks!"]
+  },
+  {
+    "title": "Big Mouth",
+    "type": "Series",
+    "genres": ["Animation", "Comedy"],
+    "year": 2017,
+    "rating": 7.9,
+    "similar": ["Human Resources", "Bojack Horseman", "F is for Family"]
+  },
+  {
+    "title": "The End of the F***ing World",
+    "type": "Series",
+    "genres": ["Adventure", "Comedy", "Crime"],
+    "year": 2017,
+    "rating": 8.1,
+    "similar": ["I Am Not Okay With This", "Sex Education", "Wayne"]
+  },
+  {
+    "title": "Killing Eve",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Comedy"],
+    "year": 2018,
+    "rating": 8.1,
+    "similar": ["Fleabag", "Barry", "Hanna"]
+  },
+  {
+    "title": "Hannibal",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Horror"],
+    "year": 2013,
+    "rating": 8.5,
+    "similar": ["Mindhunter", "True Detective", "The Silence of the Lambs"]
+  },
+  {
+    "title": "Bates Motel",
+    "type": "Series",
+    "genres": ["Drama", "Horror", "Mystery"],
+    "year": 2013,
+    "rating": 8.1,
+    "similar": ["Hannibal", "Psycho", "The Bates Haunting"]
+  },
+  {
+    "title": "American Horror Story",
+    "type": "Series",
+    "genres": ["Drama", "Horror", "Thriller"],
+    "year": 2011,
+    "rating": 8.0,
+    "similar": ["The Haunting of Hill House", "Scream Queens", "Channel Zero"]
+  },
+  {
+    "title": "The Walking Dead",
+    "type": "Series",
+    "genres": ["Drama", "Horror", "Thriller"],
+    "year": 2010,
+    "rating": 8.2,
+    "similar": ["Fear the Walking Dead", "Z Nation", "The Last of Us"]
+  },
+  {
+    "title": "Better Things",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2016,
+    "rating": 7.8,
+    "similar": ["Louie", "Atlanta", "Fleabag"]
+  },
+  {
+    "title": "This Is Us",
+    "type": "Series",
+    "genres": ["Comedy", "Drama", "Romance"],
+    "year": 2016,
+    "rating": 8.7,
+    "similar": ["Parenthood", "Brothers & Sisters", "A Million Little Things"]
+  },
+  {
+    "title": "Parenthood",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2010,
+    "rating": 8.3,
+    "similar": ["This Is Us", "Friday Night Lights", "Brothers & Sisters"]
+  },
+  {
+    "title": "Friday Night Lights",
+    "type": "Series",
+    "genres": ["Drama", "Sport"],
+    "year": 2006,
+    "rating": 8.6,
+    "similar": ["All American", "One Tree Hill", "Parenthood"]
+  },
+  {
+    "title": "One Tree Hill",
+    "type": "Series",
+    "genres": ["Drama", "Romance", "Sport"],
+    "year": 2003,
+    "rating": 7.8,
+    "similar": ["The O.C.", "Gossip Girl", "Friday Night Lights"]
+  },
+  {
+    "title": "The O.C.",
+    "type": "Series",
+    "genres": ["Comedy", "Drama", "Romance"],
+    "year": 2003,
+    "rating": 7.6,
+    "similar": ["One Tree Hill", "Gossip Girl", "90210"]
+  },
+  {
+    "title": "Gossip Girl",
+    "type": "Series",
+    "genres": ["Drama", "Romance"],
+    "year": 2007,
+    "rating": 7.4,
+    "similar": ["The O.C.", "Pretty Little Liars", "Elite"]
+  },
+  {
+    "title": "Pretty Little Liars",
+    "type": "Series",
+    "genres": ["Drama", "Mystery", "Romance"],
+    "year": 2010,
+    "rating": 7.4,
+    "similar": ["Riverdale", "Gossip Girl", "The Vampire Diaries"]
+  },
+  {
+    "title": "Riverdale",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2017,
+    "rating": 6.5,
+    "similar": ["Pretty Little Liars", "Chilling Adventures of Sabrina", "Twin Peaks"]
+  },
+  {
+    "title": "The Vampire Diaries",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Horror"],
+    "year": 2009,
+    "rating": 7.7,
+    "similar": ["The Originals", "Legacies", "True Blood"]
+  },
+  {
+    "title": "True Blood",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Mystery"],
+    "year": 2008,
+    "rating": 7.8,
+    "similar": ["The Vampire Diaries", "Supernatural", "Being Human"]
+  },
+  {
+    "title": "Supernatural",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Horror"],
+    "year": 2005,
+    "rating": 8.4,
+    "similar": ["The X-Files", "Buffy the Vampire Slayer", "Grimm"]
+  },
+  {
+    "title": "Buffy the Vampire Slayer",
+    "type": "Series",
+    "genres": ["Action", "Drama", "Fantasy"],
+    "year": 1997,
+    "rating": 8.2,
+    "similar": ["Angel", "Supernatural", "Charmed"]
+  },
+  {
+    "title": "Charmed",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy"],
+    "year": 1998,
+    "rating": 7.1,
+    "similar": ["Buffy the Vampire Slayer", "The Secret Circle", "Witches of East End"]
+  },
+  {
+    "title": "Lucifer",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Fantasy"],
+    "year": 2016,
+    "rating": 8.1,
+    "similar": ["Constantine", "Preacher", "Good Omens"]
+  },
+  {
+    "title": "Good Omens",
+    "type": "Series",
+    "genres": ["Comedy", "Fantasy"],
+    "year": 2019,
+    "rating": 8.0,
+    "similar": ["Lucifer", "Preacher", "American Gods"]
+  },
+  {
+    "title": "American Gods",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Mystery"],
+    "year": 2017,
+    "rating": 7.7,
+    "similar": ["Good Omens", "Preacher", "Carnival Row"]
+  },
+  {
+    "title": "Outlander",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Romance"],
+    "year": 2014,
+    "rating": 8.4,
+    "similar": ["The Last Kingdom", "Vikings", "Poldark"]
+  },
+  {
+    "title": "The Last Kingdom",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2015,
+    "rating": 8.5,
+    "similar": ["Vikings", "Game of Thrones", "Barbarians"]
+  },
+  {
+    "title": "Vikings",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2013,
+    "rating": 8.5,
+    "similar": ["The Last Kingdom", "Game of Thrones", "Norsemen"]
+  },
+  {
+    "title": "The White Lotus",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2021,
+    "rating": 7.8,
+    "similar": ["Succession", "Big Little Lies", "Enlightened"]
+  },
+  {
+    "title": "Big Little Lies",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2017,
+    "rating": 8.5,
+    "similar": ["The Undoing", "Sharp Objects", "Little Fires Everywhere"]
+  },
+  {
+    "title": "Sharp Objects",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2018,
+    "rating": 8.1,
+    "similar": ["Big Little Lies", "The Undoing", "True Detective"]
+  },
+  {
+    "title": "The Undoing",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2020,
+    "rating": 7.4,
+    "similar": ["Big Little Lies", "Sharp Objects", "The Night Of"]
+  },
+  {
+    "title": "The Night Of",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2016,
+    "rating": 8.5,
+    "similar": ["Criminal Justice", "How to Get Away with Murder", "The Undoing"]
+  },
+  {
+    "title": "How to Get Away with Murder",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2014,
+    "rating": 8.1,
+    "similar": ["Scandal", "The Good Wife", "Suits"]
+  },
+  {
+    "title": "Scandal",
+    "type": "Series",
+    "genres": ["Drama", "Thriller"],
+    "year": 2012,
+    "rating": 7.7,
+    "similar": ["How to Get Away with Murder", "House of Cards", "The West Wing"]
+  },
+  {
+    "title": "Suits",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2011,
+    "rating": 8.4,
+    "similar": ["The Good Wife", "Billions", "White Collar"]
+  },
+  {
+    "title": "Billions",
+    "type": "Series",
+    "genres": ["Drama"],
+    "year": 2016,
+    "rating": 8.4,
+    "similar": ["Suits", "Industry", "Succession"]
+  },
+  {
+    "title": "White Collar",
+    "type": "Series",
+    "genres": ["Comedy", "Crime", "Drama"],
+    "year": 2009,
+    "rating": 8.2,
+    "similar": ["Suits", "Psych", "Burn Notice"]
+  },
+  {
+    "title": "Burn Notice",
+    "type": "Series",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 2007,
+    "rating": 7.9,
+    "similar": ["White Collar", "Leverage", "The Blacklist"]
+  },
+  {
+    "title": "The Blacklist",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2013,
+    "rating": 8.0,
+    "similar": ["Blindspot", "Person of Interest", "Homeland"]
+  },
+  {
+    "title": "Homeland",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2011,
+    "rating": 8.3,
+    "similar": ["24", "The Americans", "Jack Ryan"]
+  },
+  {
+    "title": "24",
+    "type": "Series",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 2001,
+    "rating": 8.4,
+    "similar": ["Homeland", "Designated Survivor", "Prison Break"]
+  },
+  {
+    "title": "Prison Break",
+    "type": "Series",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 2005,
+    "rating": 8.3,
+    "similar": ["24", "Breakout Kings", "The Blacklist"]
+  },
+  {
+    "title": "Lost",
+    "type": "Series",
+    "genres": ["Adventure", "Drama", "Fantasy"],
+    "year": 2004,
+    "rating": 8.3,
+    "similar": ["The Leftovers", "Manifest", "From"]
+  },
+  {
+    "title": "The Leftovers",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Mystery"],
+    "year": 2014,
+    "rating": 8.3,
+    "similar": ["Lost", "Manifest", "Station Eleven"]
+  },
+  {
+    "title": "Manifest",
+    "type": "Series",
+    "genres": ["Drama", "Fantasy", "Mystery"],
+    "year": 2018,
+    "rating": 7.1,
+    "similar": ["Lost", "The 4400", "The Returned"]
+  },
+  {
+    "title": "The 100",
+    "type": "Series",
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "year": 2014,
+    "rating": 7.6,
+    "similar": ["The Society", "3%", "See"]
+  },
+  {
+    "title": "3%",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2016,
+    "rating": 7.3,
+    "similar": ["The 100", "The Society", "Altered Carbon"]
+  },
+  {
+    "title": "Altered Carbon",
+    "type": "Series",
+    "genres": ["Action", "Drama", "Sci-Fi"],
+    "year": 2018,
+    "rating": 8.0,
+    "similar": ["Westworld", "The Expanse", "Blade Runner"]
+  },
+  {
+    "title": "The Orville",
+    "type": "Series",
+    "genres": ["Adventure", "Comedy", "Drama"],
+    "year": 2017,
+    "rating": 8.0,
+    "similar": ["Star Trek: The Next Generation", "Galaxy Quest", "The Office"]
+  },
+  {
+    "title": "Star Trek: The Next Generation",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 1987,
+    "rating": 8.7,
+    "similar": ["Star Trek: Deep Space Nine", "The Orville", "Battlestar Galactica"]
+  },
+  {
+    "title": "Star Trek: Discovery",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "year": 2017,
+    "rating": 7.0,
+    "similar": ["Star Trek: Picard", "The Expanse", "For All Mankind"]
+  },
+  {
+    "title": "Battlestar Galactica",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2004,
+    "rating": 8.7,
+    "similar": ["The Expanse", "Star Trek", "Caprica"]
+  },
+  {
+    "title": "Doctor Who",
+    "type": "Series",
+    "genres": ["Adventure", "Drama", "Family"],
+    "year": 2005,
+    "rating": 8.6,
+    "similar": ["Torchwood", "The Sarah Jane Adventures", "Locke & Key"]
+  },
+  {
+    "title": "Torchwood",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Drama"],
+    "year": 2006,
+    "rating": 7.9,
+    "similar": ["Doctor Who", "The X-Files", "Fringe"]
+  },
+  {
+    "title": "The X-Files",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 1993,
+    "rating": 8.6,
+    "similar": ["Fringe", "Supernatural", "Twin Peaks"]
+  },
+  {
+    "title": "Fringe",
+    "type": "Series",
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "year": 2008,
+    "rating": 8.4,
+    "similar": ["The X-Files", "Lost", "Stranger Things"]
+  },
+  {
+    "title": "Twin Peaks",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 1990,
+    "rating": 8.8,
+    "similar": ["The X-Files", "True Detective", "Riverdale"]
+  },
+  {
+    "title": "Dexter",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2006,
+    "rating": 8.6,
+    "similar": ["You", "Hannibal", "The Fall"]
+  },
+  {
+    "title": "You",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Romance"],
+    "year": 2018,
+    "rating": 7.8,
+    "similar": ["Dexter", "The Fall", "Gone Girl"]
+  },
+  {
+    "title": "The Fall",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2013,
+    "rating": 8.1,
+    "similar": ["Mindhunter", "True Detective", "Luther"]
+  },
+  {
+    "title": "Luther",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2010,
+    "rating": 8.4,
+    "similar": ["Sherlock", "The Fall", "Broadchurch"]
+  },
+  {
+    "title": "Broadchurch",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2013,
+    "rating": 8.4,
+    "similar": ["The Killing", "True Detective", "Happy Valley"]
+  },
+  {
+    "title": "The Killing",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2011,
+    "rating": 8.3,
+    "similar": ["Broadchurch", "True Detective", "Top of the Lake"]
+  },
+  {
+    "title": "Happy Valley",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "year": 2014,
+    "rating": 8.5,
+    "similar": ["Broadchurch", "The Fall", "Line of Duty"]
+  },
+  {
+    "title": "Line of Duty",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2012,
+    "rating": 8.7,
+    "similar": ["Bodyguard", "Broadchurch", "The Fall"]
+  },
+  {
+    "title": "Bodyguard",
+    "type": "Series",
+    "genres": ["Action", "Crime", "Drama"],
+    "year": 2018,
+    "rating": 8.1,
+    "similar": ["Line of Duty", "Homeland", "Jack Ryan"]
+  },
+  {
+    "title": "Jack Ryan",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Thriller"],
+    "year": 2018,
+    "rating": 8.1,
+    "similar": ["Homeland", "24", "Bodyguard"]
+  },
+  {
+    "title": "The Night Manager",
+    "type": "Series",
+    "genres": ["Thriller"],
+    "year": 2016,
+    "rating": 8.1,
+    "similar": ["Bodyguard", "The Little Drummer Girl", "McMafia"]
+  },
+  {
+    "title": "The Little Drummer Girl",
+    "type": "Series",
+    "genres": ["Drama", "Thriller"],
+    "year": 2018,
+    "rating": 7.5,
+    "similar": ["The Night Manager", "Homeland", "Spy"]
+  },
+  {
+    "title": "Kleo",
+    "type": "Series",
+    "genres": ["Action", "Adventure", "Comedy"],
+    "year": 2022,
+    "rating": 7.8,
+    "similar": ["Killing Eve", "The Americans", "Nikita"]
+  },
+  {
+    "title": "The Americans",
+    "type": "Series",
+    "genres": ["Crime", "Drama", "Mystery"],
+    "year": 2013,
+    "rating": 8.4,
+    "similar": ["Homeland", "Deutschland 83", "The Spy"]
+  },
+  {
+    "title": "Deutschland 83",
+    "type": "Series",
+    "genres": ["Drama", "Thriller"],
+    "year": 2015,
+    "rating": 7.9,
+    "similar": ["The Americans", "Homeland", "The Spy"]
+  },
+  {
+    "title": "The Spy",
+    "type": "Series",
+    "genres": ["Biography", "Comedy", "Drama"],
+    "year": 2019,
+    "rating": 8.0,
+    "similar": ["The Americans", "Deutschland 83", "Argo"]
+  },
+  {
+    "title": "The Kominsky Method",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2018,
+    "rating": 8.2,
+    "similar": ["Grace and Frankie", "Curb Your Enthusiasm", "Better Things"]
+  },
+  {
+    "title": "Grace and Frankie",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2015,
+    "rating": 8.2,
+    "similar": ["The Kominsky Method", "Hot in Cleveland", "The Golden Girls"]
+  },
+  {
+    "title": "Curb Your Enthusiasm",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2000,
+    "rating": 8.8,
+    "similar": ["Seinfeld", "The Larry Sanders Show", "Louie"]
+  },
+  {
+    "title": "Seinfeld",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 1989,
+    "rating": 8.9,
+    "similar": ["Curb Your Enthusiasm", "Friends", "It's Always Sunny"]
+  },
+  {
+    "title": "The Marvelous Mrs. Maisel",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2017,
+    "rating": 8.7,
+    "similar": ["Gilmore Girls", "The Kominsky Method", "GLOW"]
+  },
+  {
+    "title": "GLOW",
+    "type": "Series",
+    "genres": ["Comedy", "Drama", "Sport"],
+    "year": 2017,
+    "rating": 8.0,
+    "similar": ["The Marvelous Mrs. Maisel", "Orange Is the New Black", "Daisy Jones & The Six"]
+  },
+  {
+    "title": "Daisy Jones & The Six",
+    "type": "Series",
+    "genres": ["Drama", "Music"],
+    "year": 2023,
+    "rating": 8.1,
+    "similar": ["Almost Famous", "The Runaways", "GLOW"]
+  },
+  {
+    "title": "Ted Lasso",
+    "type": "Series",
+    "genres": ["Comedy", "Drama", "Sport"],
+    "year": 2020,
+    "rating": 8.8,
+    "similar": ["Friday Night Lights", "The Office", "Shrinking"]
+  },
+  {
+    "title": "Shrinking",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2023,
+    "rating": 8.0,
+    "similar": ["Ted Lasso", "The Good Doctor", "In Treatment"]
+  },
+  {
+    "title": "Only Murders in the Building",
+    "type": "Series",
+    "genres": ["Comedy", "Crime", "Drama"],
+    "year": 2021,
+    "rating": 8.1,
+    "similar": ["Knives Out", "The Afterparty", "Psych"]
+  },
+  {
+    "title": "The Afterparty",
+    "type": "Series",
+    "genres": ["Comedy", "Crime", "Mystery"],
+    "year": 2022,
+    "rating": 7.5,
+    "similar": ["Only Murders in the Building", "Knives Out", "Murder Mystery"]
+  },
+  {
+    "title": "What We Do in the Shadows",
+    "type": "Series",
+    "genres": ["Comedy", "Fantasy", "Horror"],
+    "year": 2019,
+    "rating": 8.7,
+    "similar": ["The Office", "Flight of the Conchords", "Wellington Paranormal"]
+  },
+  {
+    "title": "Flight of the Conchords",
+    "type": "Series",
+    "genres": ["Comedy", "Music"],
+    "year": 2007,
+    "rating": 8.5,
+    "similar": ["What We Do in the Shadows", "The Mighty Boosh", "Portlandia"]
+  },
+  {
+    "title": "Portlandia",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2011,
+    "rating": 7.8,
+    "similar": ["Flight of the Conchords", "The Mighty Boosh", "Tim and Eric Awesome Show"]
+  },
+  {
+    "title": "The Mighty Boosh",
+    "type": "Series",
+    "genres": ["Comedy", "Fantasy", "Music"],
+    "year": 2004,
+    "rating": 8.3,
+    "similar": ["Flight of the Conchords", "What We Do in the Shadows", "Garth Marenghi's Darkplace"]
+  },
+  {
+    "title": "I Think You Should Leave",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2019,
+    "rating": 8.0,
+    "similar": ["Tim and Eric Awesome Show", "The Eric Andre Show", "Nathan for You"]
+  },
+  {
+    "title": "Nathan for You",
+    "type": "Series",
+    "genres": ["Comedy", "Documentary"],
+    "year": 2013,
+    "rating": 8.8,
+    "similar": ["How to with John Wilson", "The Rehearsal", "I Think You Should Leave"]
+  },
+  {
+    "title": "The Rehearsal",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2022,
+    "rating": 8.3,
+    "similar": ["Nathan for You", "How to with John Wilson", "Joe Pera Talks with You"]
+  },
+  {
+    "title": "Joe Pera Talks with You",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2018,
+    "rating": 8.4,
+    "similar": ["How to with John Wilson", "Nathan for You", "Detectorists"]
+  },
+  {
+    "title": "Detectorists",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2014,
+    "rating": 8.6,
+    "similar": ["Joe Pera Talks with You", "This Country", "The Trip"]
+  },
+  {
+    "title": "This Country",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2017,
+    "rating": 8.3,
+    "similar": ["The Office (UK)", "Detectorists", "People Just Do Nothing"]
+  },
+  {
+    "title": "People Just Do Nothing",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2014,
+    "rating": 8.3,
+    "similar": ["The Office (UK)", "This Country", "Trailer Park Boys"]
+  },
+  {
+    "title": "Trailer Park Boys",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2001,
+    "rating": 8.5,
+    "similar": ["It's Always Sunny", "Arrested Development", "Workaholics"]
+  },
+  {
+    "title": "Workaholics",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2011,
+    "rating": 7.9,
+    "similar": ["It's Always Sunny", "Trailer Park Boys", "The Inbetweeners"]
+  },
+  {
+    "title": "Letterkenny",
+    "type": "Series",
+    "genres": ["Comedy"],
+    "year": 2016,
+    "rating": 8.6,
+    "similar": ["Trailer Park Boys", "Workaholics", "The Inbetweeners"]
+  },
+  {
+    "title": "Reservation Dogs",
+    "type": "Series",
+    "genres": ["Comedy", "Crime", "Drama"],
+    "year": 2021,
+    "rating": 8.1,
+    "similar": ["Atlanta", "The Bear", "Ramy"]
+  },
+  {
+    "title": "Ramy",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2019,
+    "rating": 8.0,
+    "similar": ["Atlanta", "Master of None", "Reservation Dogs"]
+  },
+  {
+    "title": "The Bear",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2022,
+    "rating": 8.6,
+    "similar": ["Reservation Dogs", "Atlanta", "Boiling Point"]
+  },
+  {
+    "title": "Hacks",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2021,
+    "rating": 8.2,
+    "similar": ["The Marvelous Mrs. Maisel", "I'm Dying Up Here", "GLOW"]
+  },
+  {
+    "title": "Somebody Somewhere",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2022,
+    "rating": 7.9,
+    "similar": ["Reservation Dogs", "The Bear", "Shrill"]
+  },
+  {
+    "title": "Shrill",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2019,
+    "rating": 7.6,
+    "similar": ["Fleabag", "Insecure", "Girls"]
+  },
+  {
+    "title": "Girls",
+    "type": "Series",
+    "genres": ["Comedy", "Drama"],
+    "year": 2012,
+    "rating": 7.3,
+"similar": ["Insecure", "Fleabag", "Broad City"]
+  },
+  {
+"title": "Broad City",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2014,
+"rating": 8.4,
+"similar": ["Girls", "Workaholics", "Difficult People"]
+},
+{
+"title": "Pen15",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2019,
+"rating": 8.1,
+"similar": ["Freaks and Geeks", "Everything Sucks!", "Big Mouth"]
+},
+{
+"title": "Freaks and Geeks",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 1999,
+"rating": 8.8,
+"similar": ["Pen15", "Everything Sucks!", "My So-Called Life"]
+},
+{
+"title": "My So-Called Life",
+"type": "Series",
+"genres": ["Drama", "Romance"],
+"year": 1994,
+"rating": 8.5,
+"similar": ["Freaks and Geeks", "Dawson's Creek", "The O.C."]
+},
+{
+"title": "Dawson's Creek",
+"type": "Series",
+"genres": ["Drama", "Romance"],
+"year": 1998,
+"rating": 7.2,
+"similar": ["The O.C.", "One Tree Hill", "Felicity"]
+},
+{
+"title": "Felicity",
+"type": "Series",
+"genres": ["Drama", "Romance"],
+"year": 1998,
+"rating": 7.3,
+"similar": ["Dawson's Creek", "Gilmore Girls", "My So-Called Life"]
+},
+{
+"title": "Gilmore Girls",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2000,
+"rating": 8.2,
+"similar": ["The Marvelous Mrs. Maisel", "Bunheads", "Parenthood"]
+},
+{
+"title": "Veronica Mars",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Mystery"],
+"year": 2004,
+"rating": 8.4,
+"similar": ["Buffy the Vampire Slayer", "Nancy Drew", "iZombie"]
+},
+{
+"title": "iZombie",
+"type": "Series",
+"genres": ["Comedy", "Crime", "Drama"],
+"year": 2015,
+"rating": 7.9,
+"similar": ["Veronica Mars", "Santa Clarita Diet", "Pushing Daisies"]
+},
+{
+"title": "Pushing Daisies",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Fantasy"],
+"year": 2007,
+"rating": 8.4,
+"similar": ["Dead Like Me", "Wonderfalls", "iZombie"]
+},
+{
+"title": "Wonderfalls",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Fantasy"],
+"year": 2004,
+"rating": 8.3,
+"similar": ["Pushing Daisies", "Dead Like Me", "Joan of Arcadia"]
+},
+{
+"title": "Dead Like Me",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Fantasy"],
+"year": 2003,
+"rating": 8.0,
+"similar": ["Pushing Daisies", "Wonderfalls", "The Good Place"]
+},
+{
+"title": "Upload",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Sci-Fi"],
+"year": 2020,
+"rating": 7.9,
+"similar": ["The Good Place", "Black Mirror", "Forever"]
+},
+{
+"title": "Forever",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Fantasy"],
+"year": 2018,
+"rating": 7.9,
+"similar": ["The Good Place", "Upload", "Russian Doll"]
+},
+{
+"title": "Russian Doll",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Mystery"],
+"year": 2019,
+"rating": 7.8,
+"similar": ["Groundhog Day", "Palm Springs", "The Map of Tiny Perfect Things"]
+},
+{
+"title": "Undone",
+"type": "Series",
+"genres": ["Animation", "Drama", "Fantasy"],
+"year": 2019,
+"rating": 8.2,
+"similar": ["Bojack Horseman", "Russian Doll", "Legion"]
+},
+{
+"title": "Legion",
+"type": "Series",
+"genres": ["Action", "Adventure", "Drama"],
+"year": 2017,
+"rating": 8.2,
+"similar": ["Undone", "Fargo", "Doom Patrol"]
+},
+{
+"title": "Doom Patrol",
+"type": "Series",
+"genres": ["Action", "Adventure", "Comedy"],
+"year": 2019,
+"rating": 7.9,
+"similar": ["The Umbrella Academy", "Legion", "The Boys"]
+},
+{
+"title": "Watchmen",
+"type": "Series",
+"genres": ["Action", "Drama", "Mystery"],
+"year": 2019,
+"rating": 8.2,
+"similar": ["The Boys", "Legion", "Daredevil"]
+},
+{
+"title": "The Tick",
+"type": "Series",
+"genres": ["Action", "Adventure", "Comedy"],
+"year": 2016,
+"rating": 7.7,
+"similar": ["Doom Patrol", "The Boys", "Dirk Gently's Holistic Detective Agency"]
+},
+{
+"title": "Dirk Gently's Holistic Detective Agency",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Fantasy"],
+"year": 2016,
+"rating": 8.4,
+"similar": ["The Umbrella Academy", "The Tick", "Legion"]
+},
+{
+"title": "Good Omens",
+"type": "Series",
+"genres": ["Comedy", "Fantasy"],
+"year": 2019,
+"rating": 8.0,
+"similar": ["Lucifer", "Preacher", "Dirk Gently's Holistic Detective Agency"]
+},
+{
+"title": "Preacher",
+"type": "Series",
+"genres": ["Action", "Adventure", "Comedy"],
+"year": 2016,
+"rating": 8.1,
+"similar": ["Good Omens", "Constantine", "The Boys"]
+},
+{
+"title": "Constantine",
+"type": "Series",
+"genres": ["Drama", "Fantasy", "Horror"],
+"year": 2014,
+"rating": 7.5,
+"similar": ["Preacher", "Supernatural", "Lucifer"]
+},
+{
+"title": "Ash vs Evil Dead",
+"type": "Series",
+"genres": ["Action", "Comedy", "Fantasy"],
+"year": 2015,
+"rating": 8.3,
+"similar": ["Evil Dead", "What We Do in the Shadows", "Stan Against Evil"]
+},
+{
+"title": "Stan Against Evil",
+"type": "Series",
+"genres": ["Comedy", "Fantasy", "Horror"],
+"year": 2016,
+"rating": 7.2,
+"similar": ["Ash vs Evil Dead", "What We Do in the Shadows", "Reaper"]
+},
+{
+"title": "Reaper",
+"type": "Series",
+"genres": ["Comedy", "Fantasy"],
+"year": 2007,
+"rating": 7.9,
+"similar": ["Dead Like Me", "Ash vs Evil Dead", "Good Omens"]
+},
+{
+"title": "Santa Clarita Diet",
+"type": "Series",
+"genres": ["Comedy", "Fantasy", "Horror"],
+"year": 2017,
+"rating": 7.9,
+"similar": ["iZombie", "Ash vs Evil Dead", "What We Do in the Shadows"]
+},
+{
+"title": "Z Nation",
+"type": "Series",
+"genres": ["Action", "Adventure", "Comedy"],
+"year": 2014,
+"rating": 6.7,
+"similar": ["The Walking Dead", "Ash vs Evil Dead", "Stan Against Evil"]
+},
+{
+"title": "iZombie",
+"type": "Series",
+"genres": ["Comedy", "Crime", "Drama"],
+"year": 2015,
+"rating": 7.9,
+"similar": ["Veronica Mars", "Santa Clarita Diet", "Pushing Daisies"]
+},
+{
+"title": "The 4400",
+"type": "Series",
+"genres": ["Drama", "Mystery", "Sci-Fi"],
+"year": 2004,
+"rating": 7.3,
+"similar": ["Heroes", "Manifest", "The Returned"]
+},
+{
+"title": "Heroes",
+"type": "Series",
+"genres": ["Drama", "Fantasy", "Sci-Fi"],
+"year": 2006,
+"rating": 7.6,
+"similar": ["The 4400", "Misfits", "Alphas"]
+},
+{
+"title": "Misfits",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Sci-Fi"],
+"year": 2009,
+"rating": 8.2,
+"similar": ["Heroes", "The Umbrella Academy", "The Boys"]
+},
+{
+"title": "Alphas",
+"type": "Series",
+"genres": ["Action", "Drama", "Sci-Fi"],
+"year": 2011,
+"rating": 7.7,
+"similar": ["Heroes", "Misfits", "The Tomorrow People"]
+},
+{
+"title": "The Tomorrow People",
+"type": "Series",
+"genres": ["Action", "Drama", "Sci-Fi"],
+"year": 2013,
+"rating": 7.2,
+"similar": ["Alphas", "Heroes", "Misfits"]
+},
+{
+"title": "Orphan Black",
+"type": "Series",
+"genres": ["Action", "Drama", "Sci-Fi"],
+"year": 2013,
+"rating": 8.3,
+"similar": ["Dark Matter", "Killjoys", "The OA"]
+},
+{
+"title": "Dark Matter",
+"type": "Series",
+"genres": ["Adventure", "Drama", "Sci-Fi"],
+"year": 2015,
+"rating": 7.5,
+"similar": ["Killjoys", "The Expanse", "Firefly"]
+},
+{
+"title": "Killjoys",
+"type": "Series",
+"genres": ["Action", "Adventure", "Sci-Fi"],
+"year": 2015,
+"rating": 7.4,
+"similar": ["Dark Matter", "The Expanse", "Wynonna Earp"]
+},
+{
+"title": "Wynonna Earp",
+"type": "Series",
+"genres": ["Action", "Drama", "Fantasy"],
+"year": 2016,
+"rating": 7.3,
+"similar": ["Supernatural", "Van Helsing", "Preacher"]
+},
+{
+"title": "Van Helsing",
+"type": "Series",
+"genres": ["Action", "Drama", "Fantasy"],
+"year": 2016,
+"rating": 6.4,
+"similar": ["Wynonna Earp", "Supernatural", "The Strain"]
+},
+{
+"title": "The Strain",
+"type": "Series",
+"genres": ["Action", "Drama", "Horror"],
+"year": 2014,
+"rating": 7.3,
+"similar": ["Van Helsing", "The Walking Dead", "Helix"]
+},
+{
+"title": "Helix",
+"type": "Series",
+"genres": ["Action", "Adventure", "Horror"],
+"year": 2014,
+"rating": 6.6,
+"similar": ["The Strain", "The Walking Dead", "The Last Ship"]
+},
+{
+"title": "The Last Ship",
+"type": "Series",
+"genres": ["Action", "Drama", "Sci-Fi"],
+"year": 2014,
+"rating": 7.4,
+"similar": ["Helix", "Jericho", "Falling Skies"]
+},
+{
+"title": "Falling Skies",
+"type": "Series",
+"genres": ["Action", "Adventure", "Drama"],
+"year": 2011,
+"rating": 7.2,
+"similar": ["The Last Ship", "V", "Colony"]
+},
+{
+"title": "Colony",
+"type": "Series",
+"genres": ["Drama", "Sci-Fi", "Thriller"],
+"year": 2016,
+"rating": 7.3,
+"similar": ["Falling Skies", "The Man in the High Castle", "V"]
+},
+{
+"title": "The Man in the High Castle",
+"type": "Series",
+"genres": ["Drama", "Sci-Fi", "Thriller"],
+"year": 2015,
+"rating": 8.0,
+"similar": ["Colony", "Counterpart", "For All Mankind"]
+},
+{
+"title": "Counterpart",
+"type": "Series",
+"genres": ["Action", "Drama", "Mystery"],
+"year": 2017,
+"rating": 8.1,
+"similar": ["The Man in the High Castle", "Fringe", "Orphan Black"]
+},
+{
+"title": "For All Mankind",
+"type": "Series",
+"genres": ["Drama", "Sci-Fi"],
+"year": 2019,
+"rating": 8.0,
+"similar": ["The Man in the High Castle", "The Expanse", "Star Trek: Discovery"]
+},
+{
+"title": "The Expanse",
+"type": "Series",
+"genres": ["Adventure", "Drama", "Sci-Fi"],
+"year": 2015,
+"rating": 8.5,
+"similar": ["Battlestar Galactica", "For All Mankind", "Altered Carbon"]
+},
+{
+"title": "Raised by Wolves",
+"type": "Series",
+"genres": ["Drama", "Mystery", "Sci-Fi"],
+"year": 2020,
+"rating": 7.5,
+"similar": ["The Expanse", "Westworld", "Devs"]
+},
+{
+"title": "Devs",
+"type": "Series",
+"genres": ["Crime", "Drama", "Mystery"],
+"year": 2020,
+"rating": 7.7,
+"similar": ["Raised by Wolves", "Westworld", "Black Mirror"]
+},
+{
+"title": "Silo",
+"type": "Series",
+"genres": ["Drama", "Mystery", "Sci-Fi"],
+"year": 2023,
+"rating": 8.2,
+"similar": ["The Expanse", "Snowpiercer", "Lost"]
+},
+{
+"title": "From",
+"type": "Series",
+"genres": ["Drama", "Fantasy", "Horror"],
+"year": 2022,
+"rating": 7.8,
+"similar": ["Lost", "Wayward Pines", "Under the Dome"]
+},
+{
+"title": "Wayward Pines",
+"type": "Series",
+"genres": ["Drama", "Mystery", "Sci-Fi"],
+"year": 2015,
+"rating": 7.5,
+"similar": ["From", "Under the Dome", "The Society"]
+},
+{
+"title": "Under the Dome",
+"type": "Series",
+"genres": ["Drama", "Fantasy", "Mystery"],
+"year": 2013,
+"rating": 6.3,
+"similar": ["Wayward Pines", "From", "The Society"]
+},
+{
+"title": "The Society",
+"type": "Series",
+"genres": ["Drama", "Mystery", "Sci-Fi"],
+"year": 2019,
+"rating": 7.0,
+"similar": ["Under the Dome", "Wayward Pines", "The 100"]
+},
+{
+"title": "Yellowjackets",
+"type": "Series",
+"genres": ["Drama", "Horror", "Mystery"],
+"year": 2021,
+"rating": 7.9,
+"similar": ["Lost", "The Wilds", "From"]
+},
+{
+"title": "The Wilds",
+"type": "Series",
+"genres": ["Adventure", "Drama", "Mystery"],
+"year": 2020,
+"rating": 7.4,
+"similar": ["Yellowjackets", "Lost", "The Society"]
+},
+{
+"title": "Outer Range",
+"type": "Series",
+"genres": ["Drama", "Mystery", "Sci-Fi"],
+"year": 2022,
+"rating": 7.3,
+"similar": ["Dark", "Twin Peaks", "From"]
+},
+{
+"title": "Severance",
+"type": "Series",
+"genres": ["Drama", "Mystery", "Sci-Fi"],
+"year": 2022,
+"rating": 8.7,
+"similar": ["Black Mirror", "Devs", "Homecoming"]
+},
+{
+"title": "Homecoming",
+"type": "Series",
+"genres": ["Drama", "Mystery", "Thriller"],
+"year": 2018,
+"rating": 7.6,
+"similar": ["Severance", "Devs", "The Looming Tower"]
+},
+{
+"title": "The Looming Tower",
+"type": "Series",
+"genres": ["Drama", "History", "Thriller"],
+"year": 2018,
+"rating": 7.9,
+"similar": ["Homeland", "Zero Dark Thirty", "Bodyguard"]
+},
+{
+"title": "The Plot Against America",
+"type": "Series",
+"genres": ["Drama", "History"],
+"year": 2020,
+"rating": 7.5,
+"similar": ["The Man in the High Castle", "Chernobyl", "The Looming Tower"]
+},
+{
+"title": "When They See Us",
+"type": "Series",
+"genres": ["Biography", "Crime", "Drama"],
+"year": 2019,
+"rating": 8.9,
+"similar": ["The Night Of", "American Crime", "Unbelievable"]
+},
+{
+"title": "Unbelievable",
+"type": "Series",
+"genres": ["Crime", "Drama"],
+"year": 2019,
+"rating": 8.4,
+"similar": ["When They See Us", "The Night Of", "Mare of Easttown"]
+},
+{
+"title": "Mare of Easttown",
+"type": "Series",
+"genres": ["Crime", "Drama", "Mystery"],
+"year": 2021,
+"rating": 8.5,
+"similar": ["Unbelievable", "Sharp Objects", "True Detective"]
+},
+{
+"title": "The Outsider",
+"type": "Series",
+"genres": ["Crime", "Drama", "Fantasy"],
+"year": 2020,
+"rating": 7.6,
+"similar": ["True Detective", "Mare of Easttown", "The Night Of"]
+},
+{
+"title": "The Undoing",
+"type": "Series",
+"genres": ["Crime", "Drama", "Mystery"],
+"year": 2020,
+"rating": 7.4,
+"similar": ["Big Little Lies", "Sharp Objects", "The Night Of"]
+},
+{
+"title": "Your Honor",
+"type": "Series",
+"genres": ["Crime", "Drama", "Thriller"],
+"year": 2020,
+"rating": 7.6,
+"similar": ["The Night Of", "How to Get Away with Murder", "The Undoing"]
+},
+{
+"title": "Goliath",
+"type": "Series",
+"genres": ["Crime", "Drama"],
+"year": 2016,
+"rating": 8.0,
+"similar": ["Your Honor", "The Lincoln Lawyer", "Bosch"]
+},
+{
+"title": "Bosch",
+"type": "Series",
+"genres": ["Crime", "Drama", "Mystery"],
+"year": 2014,
+"rating": 8.4,
+"similar": ["Goliath", "The Lincoln Lawyer", "True Detective"]
+},
+{
+"title": "The Lincoln Lawyer",
+"type": "Series",
+"genres": ["Crime", "Drama", "Mystery"],
+"year": 2022,
+"rating": 7.8,
+"similar": ["Bosch", "Goliath", "Suits"]
+},
+{
+"title": "Griselda",
+"type": "Series",
+"genres": ["Biography", "Crime", "Drama"],
+"year": 2024,
+"rating": 7.5,
+"similar": ["Narcos", "Queen of the South", "El Chapo"]
+},
+{
+"title": "Queen of the South",
+"type": "Series",
+"genres": ["Action", "Crime", "Drama"],
+"year": 2016,
+"rating": 7.9,
+"similar": ["Griselda", "Narcos", "Ozark"]
+},
+{
+"title": "El Chapo",
+"type": "Series",
+"genres": ["Biography", "Crime", "Drama"],
+"year": 2017,
+"rating": 8.1,
+"similar": ["Narcos", "Griselda", "ZeroZeroZero"]
+},
+{
+"title": "ZeroZeroZero",
+"type": "Series",
+"genres": ["Crime", "Drama", "Thriller"],
+"year": 2019,
+"rating": 8.4,
+"similar": ["Narcos", "El Chapo", "Gomorrah"]
+},
+{
+"title": "Gomorrah",
+"type": "Series",
+"genres": ["Crime", "Drama"],
+"year": 2014,
+"rating": 8.7,
+"similar": ["ZeroZeroZero", "Suburra", "Romanzo Criminale"]
+},
+{
+"title": "Suburra",
+"type": "Series",
+"genres": ["Crime", "Drama", "Thriller"],
+"year": 2017,
+"rating": 8.0,
+"similar": ["Gomorrah", "Romanzo Criminale", "ZeroZeroZero"]
+},
+{
+"title": "Romanzo Criminale",
+"type": "Series",
+"genres": ["Crime", "Drama"],
+"year": 2008,
+"rating": 8.3,
+"similar": ["Gomorrah", "Suburra", "ZeroZeroZero"]
+},
+{
+"title": "McMafia",
+"type": "Series",
+"genres": ["Crime", "Drama", "Thriller"],
+"year": 2018,
+"rating": 7.5,
+"similar": ["ZeroZeroZero", "Gomorrah", "The Night Manager"]
+},
+{
+"title": "The Serpent",
+"type": "Series",
+"genres": ["Biography", "Crime", "Drama"],
+"year": 2021,
+"rating": 7.6,
+"similar": ["The Looming Tower", "McMafia", "Mindhunter"]
+},
+{
+"title": "A Very English Scandal",
+"type": "Series",
+"genres": ["Biography", "Comedy", "Crime"],
+"year": 2018,
+"rating": 7.9,
+"similar": ["The Thick of It", "Fleabag", "The Trial of Christine Keeler"]
+},
+{
+"title": "The Trial of Christine Keeler",
+"type": "Series",
+"genres": ["Drama", "History"],
+"year": 2019,
+"rating": 7.1,
+"similar": ["A Very English Scandal", "The Crown", "The Hour"]
+},
+{
+"title": "The Hour",
+"type": "Series",
+"genres": ["Drama", "History", "Romance"],
+"year": 2011,
+"rating": 8.1,
+"similar": ["The Crown", "Mad Men", "The Trial of Christine Keeler"]
+},
+{
+"title": "Mad Men",
+"type": "Series",
+"genres": ["Drama", "Romance"],
+"year": 2007,
+"rating": 8.6,
+"similar": ["The Hour", "The Crown", "Halt and Catch Fire"]
+},
+{
+"title": "Halt and Catch Fire",
+"type": "Series",
+"genres": ["Drama"],
+"year": 2014,
+"rating": 8.4,
+"similar": ["Mad Men", "Silicon Valley", "The Social Network"]
+},
+{
+"title": "Mythic Quest",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2020,
+"rating": 8.1,
+"similar": ["Silicon Valley", "The IT Crowd", "Halt and Catch Fire"]
+},
+{
+"title": "The IT Crowd",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2006,
+"rating": 8.5,
+"similar": ["Mythic Quest", "Silicon Valley", "Black Books"]
+},
+{
+"title": "Black Books",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2000,
+"rating": 8.5,
+"similar": ["The IT Crowd", "Father Ted", "Spaced"]
+},
+{
+"title": "Father Ted",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 1995,
+"rating": 8.7,
+"similar": ["Black Books", "The IT Crowd", "Spaced"]
+},
+{
+"title": "Spaced",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 1999,
+"rating": 8.5,
+"similar": ["Black Books", "Father Ted", "The IT Crowd"]
+},
+{
+"title": "The Young Ones",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 1982,
+"rating": 8.2,
+"similar": ["Bottom", "Spaced", "Blackadder"]
+},
+{
+"title": "Blackadder",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 1983,
+"rating": 8.3,
+"similar": ["The Young Ones", "Monty Python", "Fawlty Towers"]
+},
+{
+"title": "Fawlty Towers",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 1975,
+"rating": 8.8,
+"similar": ["Blackadder", "Monty Python", "The IT Crowd"]
+},
+{
+"title": "Yes, Minister",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 1980,
+"rating": 8.8,
+"similar": ["The Thick of It", "Veep", "Blackadder"]
+},
+{
+"title": "The Thick of It",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2005,
+"rating": 8.6,
+"similar": ["Veep", "Yes, Minister", "In the Loop"]
+},
+{
+"title": "I'm Alan Partridge",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 1997,
+"rating": 8.5,
+"similar": ["The Office (UK)", "Extras", "The Trip"]
+},
+{
+"title": "The Trip",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2010,
+"rating": 7.9,
+"similar": ["I'm Alan Partridge", "Detectorists", "Curb Your Enthusiasm"]
+},
+{
+"title": "Garth Marenghi's Darkplace",
+"type": "Series",
+"genres": ["Comedy", "Fantasy", "Horror"],
+"year": 2004,
+"rating": 8.5,
+"similar": ["The Mighty Boosh", "What We Do in the Shadows", "Toast of London"]
+},
+{
+"title": "Toast of London",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2012,
+"rating": 8.2,
+"similar": ["Garth Marenghi's Darkplace", "The IT Crowd", "I'm Alan Partridge"]
+},
+{
+"title": "The League of Gentlemen",
+"type": "Series",
+"genres": ["Comedy", "Horror"],
+"year": 1999,
+"rating": 8.4,
+"similar": ["Inside No. 9", "Psychoville", "Garth Marenghi's Darkplace"]
+},
+{
+"title": "Inside No. 9",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Horror"],
+"year": 2014,
+"rating": 8.5,
+"similar": ["The League of Gentlemen", "Black Mirror", "Psychoville"]
+},
+{
+"title": "Psychoville",
+"type": "Series",
+"genres": ["Comedy", "Crime", "Drama"],
+"year": 2009,
+"rating": 8.1,
+"similar": ["The League of Gentlemen", "Inside No. 9", "Garth Marenghi's Darkplace"]
+},
+{
+"title": "Brassic",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2019,
+"rating": 8.1,
+"similar": ["The Inbetweeners", "Shameless", "People Just Do Nothing"]
+},
+{
+"title": "Shameless",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2004,
+"rating": 8.6,
+"similar": ["Brassic", "The Inbetweeners", "Trailer Park Boys"]
+},
+{
+"title": "Skins",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2007,
+"rating": 8.2,
+"similar": ["The Inbetweeners", "Misfits", "Skins"]
+},
+{
+"title": "Misfits",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Sci-Fi"],
+"year": 2009,
+"rating": 8.2,
+"similar": ["Skins", "The Umbrella Academy", "The Boys"]
+},
+{
+"title": "The Inbetweeners",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2008,
+"rating": 8.3,
+"similar": ["Skins", "Derry Girls", "Fresh Meat"]
+},
+{
+"title": "Fresh Meat",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2011,
+"rating": 7.9,
+"similar": ["The Inbetweeners", "Skins", "Bad Education"]
+},
+{
+"title": "Bad Education",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2012,
+"rating": 7.7,
+"similar": ["The Inbetweeners", "Fresh Meat", "Drifters"]
+},
+{
+"title": "Drifters",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2013,
+"rating": 7.3,
+"similar": ["Bad Education", "The Inbetweeners", "Fresh Meat"]
+},
+{
+"title": "Catastrophe",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Romance"],
+"year": 2015,
+"rating": 8.1,
+"similar": ["Fleabag", "This Way Up", "You're the Worst"]
+},
+{
+"title": "You're the Worst",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Romance"],
+"year": 2014,
+"rating": 8.1,
+"similar": ["Catastrophe", "Love", "Lovesick"]
+},
+{
+"title": "Lovesick",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Romance"],
+"year": 2014,
+"rating": 8.2,
+"similar": ["You're the Worst", "Catastrophe", "Love"]
+},
+{
+"title": "Love",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Romance"],
+"year": 2016,
+"rating": 7.7,
+"similar": ["You're the Worst", "Lovesick", "Master of None"]
+},
+{
+"title": "Easy",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Romance"],
+"year": 2016,
+"rating": 7.2,
+"similar": ["Love", "Master of None", "High Maintenance"]
+},
+{
+"title": "High Maintenance",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2016,
+"rating": 8.2,
+"similar": ["Easy", "Master of None", "Love"]
+},
+{
+"title": "Master of None",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2015,
+"rating": 8.3,
+"similar": ["High Maintenance", "Love", "Atlanta"]
+},
+{
+"title": "Atlanta",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2016,
+"rating": 8.6,
+"similar": ["Master of None", "Reservation Dogs", "Dave"]
+},
+{
+"title": "Dave",
+"type": "Series",
+"genres": ["Comedy", "Music"],
+"year": 2020,
+"rating": 8.2,
+"similar": ["Atlanta", "Master of None", "Insecure"]
+},
+{
+"title": "Insecure",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2016,
+"rating": 7.9,
+"similar": ["Atlanta", "Master of None", "Girls"]
+},
+{
+"title": "Girls",
+"type": "Series",
+"genres": ["Comedy", "Drama"],
+"year": 2012,
+"rating": 7.3,
+"similar": ["Insecure", "Broad City", "Fleabag"]
+},
+{
+"title": "Broad City",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2014,
+"rating": 8.4,
+"similar": ["Girls", "Workaholics", "Difficult People"]
+},
+{
+"title": "Difficult People",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2015,
+"rating": 7.4,
+"similar": ["Broad City", "30 Rock", "The Other Two"]
+},
+{
+"title": "The Other Two",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2019,
+"rating": 8.0,
+"similar": ["Difficult People", "30 Rock", "Schitt's Creek"]
+},
+{
+"title": "Schitt's Creek",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2015,
+"rating": 8.5,
+"similar": ["The Other Two", "Arrested Development", "Parks and Recreation"]
+},
+{
+"title": "Kim's Convenience",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2016,
+"rating": 8.2,
+"similar": ["Schitt's Creek", "Superstore", "The Good Place"]
+},
+{
+"title": "Superstore",
+"type": "Series",
+"genres": ["Comedy"],
+"year": 2015,
+"rating": 7.8,
+"similar": ["Kim's Convenience", "The Office", "Brooklyn Nine-Nine"]
+},
+{
+"title": "Brooklyn Nine-Nine",
+"type": "Series",
+"genres": ["Comedy", "Crime"],
+"year": 2013,
+"rating": 8.4,
+"similar": ["Superstore", "The Office", "Parks and Recreation"]
+},
+{
+"title": "The Good Place",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Fantasy"],
+"year": 2016,
+"rating": 8.2,
+"similar": ["Kim's Convenience", "Upload", "Russian Doll"]
+},
+{
+"title": "Upload",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Sci-Fi"],
+"year": 2020,
+"rating": 7.9,
+"similar": ["The Good Place", "Forever", "Black Mirror"]
+},
+{
+"title": "Forever",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Fantasy"],
+"year": 2018,
+"rating": 7.9,
+"similar": ["The Good Place", "Upload", "Russian Doll"]
+},
+{
+"title": "Russian Doll",
+"type": "Series",
+"genres": ["Comedy", "Drama", "Mystery"],
+"year": 2019,
+"rating": 7.8,
+"similar": ["Groundhog Day", "Palm Springs", "The Map of Tiny Perfect Things"]
+},
+{
+"title": "Palm Springs",
+"type": "Movie",
+"genres": ["Comedy", "Fantasy", "Romance"],
+"year": 2020,
+"rating": 7.4,
+"similar": ["Russian Doll", "Groundhog Day", "The Map of Tiny Perfect Things"]
+},
+{
+"title": "The Map of Tiny Perfect Things",
+"type": "Movie",
+"genres": ["Comedy", "Fantasy", "Romance"],
+"year": 2021,
+"rating": 6.5,
+"similar": ["Palm Springs", "Russian Doll", "Groundhog Day"]
+}
+]
